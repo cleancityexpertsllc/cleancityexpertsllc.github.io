@@ -460,7 +460,7 @@
   @media (max-width:960px){ .area-grid{grid-template-columns:minmax(0,1fr); gap:36px} }
   @media (max-width:640px){ .area-zone{padding:22px} .area-ctas .btn{flex:1 1 100%} }
 
-  /* Google review placeholder */
+  /* Google review */
   .google-review{background:var(--surface); border-block:1px solid var(--line)}
   .google-card{
     display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr); gap:40px; align-items:center;
@@ -480,7 +480,7 @@
   .google-card .google-copy{color:var(--muted); font-size:17.5px; margin:12px 0 0; max-width:36em}
   .google-card .google-copy strong{color:var(--ink)}
   .google-placeholder{
-    border:2px dashed var(--line); border-radius:16px; background:var(--surface);
+    border:1px solid var(--line); border-radius:16px; background:var(--surface);
     padding:24px; text-align:center;
   }
   .google-placeholder .soon{
@@ -490,7 +490,6 @@
   }
   .google-placeholder p{color:var(--muted); margin:14px 0 0; font-size:15.5px}
   .google-placeholder .btn{margin-top:18px; width:100%}
-  .google-placeholder .btn[disabled]{opacity:.55; cursor:not-allowed}
   .google-actions{display:flex; gap:12px; flex-wrap:wrap; margin-top:24px}
   @media (max-width:960px){ .google-card{grid-template-columns:minmax(0,1fr); gap:30px} }
   @media (max-width:640px){
@@ -1190,7 +1189,7 @@
     </div>
   </section>
 
-  <!-- GOOGLE REVIEW (link placeholder) -->
+  <!-- GOOGLE REVIEW -->
   <section class="google-review" id="google-review" aria-label="Review Clean City Experts on Google">
     <div class="wrap">
       <div class="google-card">
@@ -1203,18 +1202,17 @@
             </div>
           </div>
           <h2>Review Us On Google</h2>
-          <p class="google-copy">Our Google review link is <strong>coming soon</strong> — we're setting it up now so the next host, property manager, or homeowner who searches for a cleaner in Atlanta can read your words right where they're looking.</p>
-          <p class="google-copy">Cleaned by us already? Don't wait on the link: write your review with Squirt above, copy it, and paste it on Google the moment the link goes live — or text it straight to our business line and we'll make sure it counts.</p>
+          <p class="google-copy">Our Google review link is <strong>live</strong> — one tap opens our review form so the next host, property manager, or homeowner who searches for a cleaner in Atlanta can read your words right where they're looking.</p>
+          <p class="google-copy">Cleaned by us already? Head straight to Google, or write your review with Squirt above first, copy it, and paste it in — either way, honest stars and real words are what help the next client find us.</p>
           <div class="google-actions">
-            <a class="btn btn-primary" href="#leave-review">Write my review</a>
-            <a class="btn btn-ghost" href="sms:+14706948917?&amp;body=Hi%20Clean%20City%20Experts%2C%20here%27s%20my%20review%3A%20">Text (470) 694-8917</a>
+            <a class="btn btn-primary" href="https://g.page/r/CUwmQVNCBDdMECE/review" target="_blank" rel="noopener">Review us on Google</a>
+            <a class="btn btn-ghost" href="#leave-review">Write it with Squirt first</a>
           </div>
         </div>
-        <div class="google-placeholder" aria-label="Google review link coming soon">
-          <span class="soon">Link coming soon</span>
-          <p>The direct Google review link will live right here. Until then, this button stays parked — we'd rather show you an honest placeholder than send you to the wrong place.</p>
-          <!-- TODO: replace this disabled placeholder with the live Google review URL when the profile link is ready. -->
-          <button class="btn btn-primary" type="button" disabled aria-disabled="true">Google review link — coming soon</button>
+        <div class="google-placeholder" aria-label="Leave a Google review">
+          <span class="soon">Live on Google</span>
+          <p>Tap below and Google opens our review form in a new tab. Pick your stars, say what we cleaned, and hit post — it takes about a minute.</p>
+          <a class="btn btn-primary" href="https://g.page/r/CUwmQVNCBDdMECE/review" target="_blank" rel="noopener">Leave a Google review ★</a>
         </div>
       </div>
     </div>
@@ -1795,7 +1793,7 @@
           <li><a href="https://www.tiktok.com/@cleancityexperts.llc" target="_blank" rel="noopener">TikTok @cleancityexperts.llc</a></li>
           <li><a href="#contact">Request a quote</a></li>
           <li><a href="#leave-review">Leave a review</a></li>
-          <li><a href="#google-review">Review us on Google (link coming soon)</a></li>
+          <li><a href="https://g.page/r/CUwmQVNCBDdMECE/review" target="_blank" rel="noopener">Review us on Google</a></li>
         </ul>
       </div>
     </div>
