@@ -1811,18 +1811,25 @@
     <div class="wrap">
       <p class="kicker">The Clean City blog</p>
       <h2 class="section-title">Notes From The Caddy</h2>
-      <p class="lede">Eleven posts from real jobs — the rules, products, and details behind our standard. Pick a post to read it right here.</p>
+      <p class="lede">Twelve posts from real jobs and the wildest true stories in cleaning — the rules, products, and details behind our standard. Pick a post to read it right here.</p>
 
       <div class="blog-filters" role="group" aria-label="Filter posts">
-        <button class="chip" type="button" data-filter="all" aria-pressed="true">All 11 posts</button>
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">All 12 posts</button>
         <button class="chip" type="button" data-filter="standards" aria-pressed="false">Pro standards</button>
         <button class="chip" type="button" data-filter="products" aria-pressed="false">Products we use</button>
         <button class="chip" type="button" data-filter="turnover" aria-pressed="false">Turnover tips</button>
+        <button class="chip" type="button" data-filter="bizarre" aria-pressed="false">Bizarre but true</button>
       </div>
 
       <article class="reader" id="reader" aria-live="polite"></article>
 
       <div class="post-grid" id="post-grid">
+        <article class="post-card" data-cat="bizarre" data-post="toilet-paper-roses">
+          <div class="meta">Bizarre but true · Dec 23, 2026</div>
+          <h3>The Intruder Who Left Toilet-Paper Roses</h3>
+          <p>A Massachusetts man came home to a spotless house, nothing stolen — and origami roses on the toilet paper. A true story, and the pro lesson hiding inside it.</p>
+          <button class="read" type="button" data-read="toilet-paper-roses">Read the post →</button>
+        </article>
         <article class="post-card" data-cat="products" data-post="orange-glo">
           <div class="meta">Products we use · Dec 23, 2026</div>
           <h3>Wood Tells On You: Orange Glo 2-in-1 Clean &amp; Polish</h3>
@@ -1894,6 +1901,29 @@
   </section>
 
   <!-- POST TEMPLATES -->
+  <template id="tpl-toilet-paper-roses">
+    <div class="meta"><span class="cat">Bizarre but true</span><span>December 23, 2026</span><span>By Clean City Experts</span><span>3 min read</span></div>
+    <h3>The Intruder Who Left Toilet-Paper Roses</h3>
+    <div class="body">
+      <p>Most people lock their doors because they're afraid someone will take something. Nate Roman of Marlborough, Massachusetts, got the opposite problem: on May 15, 2019, he came home from work, smelled cleaning chemicals, and realized a stranger had been inside his house — and instead of taking anything, they had cleaned it.</p>
+      <p>The beds were made. The rugs were vacuumed. The toilets were scrubbed. And on the toilet paper rolls sat origami roses, folded with the kind of care you only see in a hotel bathroom. Nothing was missing. The one room the mystery cleaner skipped? The kitchen — which Roman himself called a little disappointing. Even a free clean has a critic.</p>
+      <h4>A clean crime scene</h4>
+      <p>Roman did what any of us would do: he called the police. Officers checked with neighbors, who had seen nothing suspicious, and police said they had no suspects and no similar reports. Roman believed he may have left the back door unlocked that day, which is how the visitor likely got in — no broken locks, no forced entry, just a door and a very motivated guest.</p>
+      <p>His theory, shared with CBS News, is the one most cleaners would land on: a professional cleaning service went to the wrong house. His evidence was the finishing touch. "I'm pretty sure, based on the quality of the toilet paper flowers, that this was a professional that made a mistake." When the toilet paper is your best witness, you know the work was good.</p>
+      <p>He kept the roses as souvenirs. Honestly? We respect it. That's not evidence, that's a five-star review you can hold.</p>
+      <h4>The pro lesson inside the weirdness</h4>
+      <p>Funny as it is, this story is a masterclass in why professional cleaning runs on verification, not vibes:</p>
+      <ul>
+        <li><strong>Confirm the address — twice.</strong> Unit numbers, gate codes, and "the blue door, not the gray one" exist because wrong-house cleans are a real thing. We confirm where we're going before a single rag comes out of the caddy.</li>
+        <li><strong>Access is agreed, never assumed.</strong> A pro should only ever enter a home they were invited into, on the day and time agreed. If anything looks off on arrival, the job stops and the client gets a call.</li>
+        <li><strong>Lock up like you live there.</strong> Roman's unlocked back door is the quiet villain of this story. Doors locked, alarm set — that's the cheapest security system ever made.</li>
+        <li><strong>Finishing touches testify.</strong> Nobody remembers a vacuumed rug a week later. Everybody remembers the rose. Details are how a clean proves a professional was there — preferably one you actually hired.</li>
+      </ul>
+      <h4>Atlanta, your turn</h4>
+      <p>We can't promise a mystery cleaner will fold roses in your bathroom — and frankly, you shouldn't want one who wasn't invited. What Clean City Experts can promise is the invited kind: Airbnb turnovers, apartment amenities, medical offices, and homes across South Metro Atlanta, cleaned to a standard worth writing home about. Read more stories and standards on this blog, then book your clean at cleancityexperts.com or call or text <a href="tel:+14706948917">(470) 694-8917</a>. Trust The Experts, See The Difference.</p>
+      <p class="affiliate-note">Sources: CBS News reporting via <a href="https://www.news9.com/story/5e3477e6527dcf49dad723b9/stranger-reportedly-breaks-into-a-home-cleans-it-then-leaves-without-stealing-anything" target="_blank" rel="noopener">News 9</a> and <a href="https://www.scarymommy.com/broke-into-home-cleaned-it" target="_blank" rel="noopener">Scary Mommy</a> (originally reported May 2019; the cleaner's identity was never confirmed).</p>
+    </div>
+  </template>
   <template id="tpl-orange-glo">
     <div class="meta"><span class="cat">Products we use</span><span>December 23, 2026</span><span>By Clean City Experts</span><span>3 min read</span></div>
     <h3>Wood Tells On You: Orange Glo 2-in-1 Clean &amp; Polish</h3>
@@ -2499,8 +2529,9 @@
 </script>
 <script>
 (function(){
-  var order = ["orange-glo","rag-rule","bed-corners","comet","floor-cleaner","vacuum","hard-water","checklist","baseboards","medical","trash-can"];
+  var order = ["toilet-paper-roses","orange-glo","rag-rule","bed-corners","comet","floor-cleaner","vacuum","hard-water","checklist","baseboards","medical","trash-can"];
   var titles = {
+    "toilet-paper-roses":"The Intruder Who Left Toilet-Paper Roses",
     "orange-glo":"Orange Glo Wood Polish",
     "rag-rule":"Once It Touches The Toilet, It's Retired",
     "bed-corners":"Hospital Bed Corners",
@@ -3187,6 +3218,7 @@
   }
 
   var POSTS = [
+    {slug:"toilet-paper-roses", title:"The Intruder Who Left Toilet-Paper Roses", keys:["toilet paper roses","roses","intruder","stranger","bizarre"]},
     {slug:"orange-glo", title:"Orange Glo Wood Polish", keys:["orange glo post","wood polish post"]},
     {slug:"rag-rule", title:"Once It Touches The Toilet, It's Retired", keys:["rag rule","rag","cross contamination","toilet rag"]},
     {slug:"bed-corners", title:"Hospital Bed Corners", keys:["bed corners","hospital corners","make the bed","bed making"]},
@@ -3561,7 +3593,7 @@
           if(window.innerWidth <= 860) setTimeout(function(){ closePanel(false); }, 450);
         });
       } else {
-        reply("That's the end of the shelf in that direction. The blog has 11 posts — want the list?",
+        reply("That's the end of the shelf in that direction. The blog has 12 posts — want the list?",
           [goAction("Open the blog", "blog", true)]);
       }
       return;
@@ -3570,10 +3602,12 @@
     if(has(t, ["turnover tips", "turnover posts"])) filter = "turnover";
     else if(has(t, ["pro standards", "standards posts"])) filter = "standards";
     else if(has(t, ["products we use", "product posts"])) filter = "products";
+    else if(has(t, ["bizarre but true", "bizarre posts"])) filter = "bizarre";
     else if(has(t, ["all posts", "every post"])) filter = "all";
-    if(filter && has(t, ["show", "filter", "only", "see", "open", "posts", "tips", "standards", "products"])){
-      var names = {all:"all 11 posts", standards:"the pro-standards posts",
-                   products:"the products-we-use posts", turnover:"the turnover-tips posts"};
+    if(filter && has(t, ["show", "filter", "only", "see", "open", "posts", "tips", "standards", "products", "bizarre"])){
+      var names = {all:"all 12 posts", standards:"the pro-standards posts",
+                   products:"the products-we-use posts", turnover:"the turnover-tips posts",
+                   bizarre:"the bizarre-but-true posts"};
       reply("Filtered the blog to " + names[filter] + " and took you there.", null, function(){
         var chip = document.querySelector('.chip[data-filter="' + filter + '"]');
         if(chip) chip.click();
@@ -3755,10 +3789,10 @@
 
     /* blog list */
     if(has(t, ["blog", "articles", "posts", "cleaning tips", "tips"])){
-      reply("Notes From The Caddy — 11 posts from real jobs: the rag rule, hospital bed corners, hard-water spots, baseboards, the guest-ready checklist, and the products we stake our name on. Want a topic, or the whole shelf?",
+      reply("Notes From The Caddy — 12 posts from real jobs and the wildest true stories in cleaning: today's bizarre-but-true tale of the intruder who left toilet-paper roses, plus the rag rule, hospital bed corners, hard-water spots, baseboards, the guest-ready checklist, and the products we stake our name on. Want a topic, or the whole shelf?",
         [goAction("Open the blog", "blog", true),
-         ask("Turnover tips", "Show turnover tips"), ask("Pro standards", "Show pro standards"),
-         ask("Products we use", "Show products we use")]);
+         ask("Bizarre but true", "Show bizarre but true posts"), ask("Turnover tips", "Show turnover tips"),
+         ask("Pro standards", "Show pro standards"), ask("Products we use", "Show products we use")]);
       return;
     }
 
