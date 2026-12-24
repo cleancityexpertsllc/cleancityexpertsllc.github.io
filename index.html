@@ -1736,7 +1736,7 @@
     <div class="wrap">
       <p class="kicker">Shop our caddy</p>
       <h2 class="section-title">What The Pros Reach For</h2>
-      <p class="lede">These are the actual products in our cleaning caddy on medical office nights and Airbnb flips. We wrote up how and why we use each one on the blog — grab the same bottles and tools for your own home.</p>
+      <p class="lede">These are the actual products in our cleaning caddy on medical office nights and Airbnb flips. We wrote up how and why we use most of them on the blog — grab the same bottles, cloths, and tools for your own home.</p>
       <div class="shop-grid">
         <article class="product">
           <span class="where">Bathrooms</span>
@@ -1761,6 +1761,18 @@
           <h3>Bar Keeper's Friend Soft Cleanser</h3>
           <p>The lesson product from Squirt's hard-water spots video. It breaks down mineral spots on stainless steel, chrome, and glass so fixtures shine like new — no harsh scrubbing needed.</p>
           <a class="btn btn-light" href="https://link.amazon/B0eEcpemu" target="_blank" rel="nofollow sponsored noopener">See it on Amazon</a>
+        </article>
+        <article class="product">
+          <span class="where">In our videos</span>
+          <h3>Microfiber Cleaning Cloth for Kitchen &amp; Households, Towels for Cars</h3>
+          <p>Yes, these are the cloths you see in our videos — the ones in hand on real jobs, not props bought for the camera. If it wipes on screen, this is what's doing the wiping.</p>
+          <a class="btn btn-light" href="https://link.amazon/B031EeHUq" target="_blank" rel="nofollow sponsored noopener">See it on Amazon</a>
+        </article>
+        <article class="product">
+          <span class="where">In our videos</span>
+          <h3>Cleanex Microfiber Cleaning Cloth for Kitchen &amp; Households, Towels for Cars (300gsm) (Pack of 24 Blue)</h3>
+          <p>The blue Cleanex cloths from our videos, stocked by the 24-pack so a fresh one is always ready. And once a cloth touches the toilet, it's retired — that's the rag rule.</p>
+          <a class="btn btn-light" href="https://link.amazon/B0beaKnFq" target="_blank" rel="nofollow sponsored noopener">See it on Amazon</a>
         </article>
         <article class="product product-wide">
           <span class="where">Wood &amp; stainless steel</span>
@@ -3215,6 +3227,10 @@
      blurb:"Our lightweight bagless upright goes unit to unit — light enough for stairs and tight flips, strong enough for guest-ready floors."},
     {name:"Bar Keeper's Friend Soft Cleanser", keys:["bar keeper","barkeeper","soft cleanser","bkf"], url:"https://link.amazon/B0eEcpemu", post:"hard-water",
      blurb:"Bar Keeper's Friend Soft Cleanser is the hard-water lesson product. It breaks down mineral spots on stainless, chrome, and glass so fixtures shine like new — no harsh scrubbing."},
+    {name:"Cleanex Microfiber Cleaning Cloth (300gsm) (Pack of 24 Blue)", keys:["cleanex","24-pack","24 pack","blue cloth"], url:"https://link.amazon/B0beaKnFq", post:null,
+     blurb:"The blue Cleanex cloths are the ones you see in our videos, stocked by the 24-pack so a fresh one is always ready. And once a cloth touches the toilet, it's retired — that's the rag rule."},
+    {name:"Microfiber Cleaning Cloth for Kitchen & Households, Towels for Cars", keys:["microfiber","cloth","cloths","towel"], url:"https://link.amazon/B031EeHUq", post:null,
+     blurb:"Yes — these microfiber cloths are the ones you see in our videos, in hand on real jobs. Not props bought for the camera; if it wipes on screen, this is what's doing the wiping."},
     {name:"Orange Glo Wood 2-in-1", keys:["orange glo","wood polish","wood cleaner"], url:"https://link.amazon/B02Wvxhzo", post:"orange-glo",
      blurb:"Orange Glo Wood Furniture 2-in-1 cleans and polishes wood in one pass — and we run it on stainless steel too, for that streak-free appliance shine."}
   ];
@@ -3638,17 +3654,17 @@
 
     /* products / caddy */
     if(product){
-      reply(product.blurb,
-        [link("See it on Amazon", product.url, true, true, "nofollow sponsored noopener"),
-         run("Read our post on it", function(){ openPost(product.post); }),
-         goAction("Shop the whole caddy", "shop")]);
+      var productActions = [link("See it on Amazon", product.url, true, true, "nofollow sponsored noopener")];
+      if(product.post) productActions.push(run("Read our post on it", function(){ openPost(product.post); }));
+      productActions.push(goAction("Shop the whole caddy", "shop"));
+      reply(product.blurb, productActions);
       return;
     }
     if(has(t, ["shop", "caddy", "what products", "products do you use", "supplies do you use", "buy"])){
-      reply("Our caddy, the actual lineup from medical nights and Airbnb flips:\n• Comet Ultra Bathroom Spray\n• Member's Mark No Rinse Floor Cleaner\n• Lightweight Upright Vacuum\n• Bar Keeper's Friend Soft Cleanser\n• Orange Glo Wood 2-in-1\nName one and I'll pull it up, or browse the shelf.",
+      reply("Our caddy, the actual lineup from medical nights and Airbnb flips:\n• Comet Ultra Bathroom Spray\n• Member's Mark No Rinse Floor Cleaner\n• Lightweight Upright Vacuum\n• Bar Keeper's Friend Soft Cleanser\n• Microfiber Cleaning Cloth for Kitchen & Households, Towels for Cars\n• Cleanex Microfiber Cleaning Cloth (300gsm) (Pack of 24 Blue)\n• Orange Glo Wood 2-in-1\nName one and I'll pull it up, or browse the shelf.",
         [goAction("Shop Our Caddy", "shop", true),
          ask("Comet", "Tell me about Comet"), ask("Bar Keeper's Friend", "Tell me about Bar Keeper's Friend"),
-         ask("Vacuum", "Tell me about the vacuum")]);
+         ask("Microfiber cloths", "Tell me about the microfiber cloths"), ask("Cleanex", "Tell me about Cleanex")]);
       return;
     }
     if(has(t, ["bring your own", "bring supplies", "own supplies", "own equipment", "linens", "restock"])){
