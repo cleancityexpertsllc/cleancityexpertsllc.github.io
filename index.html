@@ -1831,10 +1831,10 @@
     <div class="wrap">
       <p class="kicker">The Clean City blog</p>
       <h2 class="section-title">Notes From The Caddy</h2>
-      <p class="lede">Twelve posts from real jobs and the wildest true stories in cleaning — the rules, products, and details behind our standard. Pick a post to read it right here.</p>
+      <p class="lede">Thirteen posts from real jobs and the wildest true stories in cleaning — the rules, products, and details behind our standard. Pick a post to read it right here.</p>
 
       <div class="blog-filters" role="group" aria-label="Filter posts">
-        <button class="chip" type="button" data-filter="all" aria-pressed="true">All 12 posts</button>
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">All 13 posts</button>
         <button class="chip" type="button" data-filter="standards" aria-pressed="false">Pro standards</button>
         <button class="chip" type="button" data-filter="products" aria-pressed="false">Products we use</button>
         <button class="chip" type="button" data-filter="turnover" aria-pressed="false">Turnover tips</button>
@@ -1844,6 +1844,12 @@
       <article class="reader" id="reader" aria-live="polite"></article>
 
       <div class="post-grid" id="post-grid">
+        <article class="post-card" data-cat="bizarre" data-post="handsome-cleaner-coffee-deal">
+          <div class="meta">Bizarre but true · Dec 24, 2026</div>
+          <h3>He Showed Up To Clean The Mall. The Internet Gave Him A Coffee Deal.</h3>
+          <p>A 54-year-old mall cleaner in Shenyang went viral for looking like a movie star — then landed a coffee ad. The pro lesson: presentation is part of the clean.</p>
+          <button class="read" type="button" data-read="handsome-cleaner-coffee-deal">Read the post →</button>
+        </article>
         <article class="post-card" data-cat="bizarre" data-post="toilet-paper-roses">
           <div class="meta">Bizarre but true · Dec 23, 2026</div>
           <h3>The Intruder Who Left Toilet-Paper Roses</h3>
@@ -1921,6 +1927,21 @@
   </section>
 
   <!-- POST TEMPLATES -->
+  <template id="tpl-handsome-cleaner-coffee-deal">
+    <div class="meta"><span class="cat">Bizarre but true</span><span>December 24, 2026</span><span>By Clean City Experts</span><span>3 min read</span></div>
+    <h3>He Showed Up To Clean The Mall. The Internet Gave Him A Coffee Deal.</h3>
+    <div class="body">
+      <p>Some people clock in hoping nobody notices them. Chen Jingfu clocked in at a shopping mall in Shenyang, China, climbed onto a floor-cleaning machine in a white shirt, vest, and bow tie — and the internet decided he looked like a movie star.</p>
+      <p>Chen, 54, went viral in October after a passer-by filmed him working at the upscale MixC mall. Viewers said he resembled actor Hu Ge, dubbed him China's 'most handsome cleaner,' and followed his Douyin account, 'Shenyang Cleaning Uncle,' by the hundreds of thousands — close to 350,000 followers, according to 8Days/CNA reporting published Dec. 19–20, 2026.</p>
+      <p>Then it got better. Coffee chain Luckin Coffee signed him for an advertising campaign — reportedly after customers in Shenyang suggested it. In the promo photos he traded the cleaning machine for a sharp suit and sunglasses, holding a 9.9-yuan cup of coffee like it was a luxury product. And in the most on-brand detail of the whole story: during the shoot, he reportedly checked how clean the coffee outlet was and praised its hygiene standards as worth learning from. Once a cleaner, always inspecting.</p>
+      <p>Fame had a cost, though. Chen turned down influencer-management offers, and in November he left the mall job because constant photo and interview requests were getting in the way of actually doing the work. He has since taken a cleaning job at a tourist attraction in his hometown of Benxi. The man got a coffee deal and still went back to cleaning. Respect.</p>
+      <h4>The Clean City lesson</h4>
+      <p>Nobody is promising you a coffee contract for mopping well. But notice what people actually responded to: a crisp uniform, good posture, a machine handled with pride, and a worker who looked like he took the job seriously. Presentation is not vanity — it's proof. When a guest, patient, or property manager sees a crew that looks sharp and moves with purpose, they trust the clean before they ever inspect a baseboard.</p>
+      <p>That's why our team shows up in uniform, caddy stocked, checklist in hand. The shine gets noticed. So does the person delivering it.</p>
+      <p>Trust The Experts, See The Difference™ — Atlanta and South Metro Atlanta, call or text <a href="tel:+14706948917">(470) 694-8917</a>.</p>
+      <p class="affiliate-note">Source: <a href="https://www.8days.sg/entertainment/asian/chinese-uncle-viral-look-hu-ge-now-luckin-coffee-ad-867171" target="_blank" rel="noopener">8Days/CNA, Dec. 19, 2026</a>.</p>
+    </div>
+  </template>
   <template id="tpl-toilet-paper-roses">
     <div class="meta"><span class="cat">Bizarre but true</span><span>December 23, 2026</span><span>By Clean City Experts</span><span>3 min read</span></div>
     <h3>The Intruder Who Left Toilet-Paper Roses</h3>
@@ -2549,8 +2570,9 @@
 </script>
 <script>
 (function(){
-  var order = ["toilet-paper-roses","orange-glo","rag-rule","bed-corners","comet","floor-cleaner","vacuum","hard-water","checklist","baseboards","medical","trash-can"];
+  var order = ["handsome-cleaner-coffee-deal","toilet-paper-roses","orange-glo","rag-rule","bed-corners","comet","floor-cleaner","vacuum","hard-water","checklist","baseboards","medical","trash-can"];
   var titles = {
+    "handsome-cleaner-coffee-deal":"He Showed Up To Clean The Mall. The Internet Gave Him A Coffee Deal.",
     "toilet-paper-roses":"The Intruder Who Left Toilet-Paper Roses",
     "orange-glo":"Orange Glo Wood Polish",
     "rag-rule":"Once It Touches The Toilet, It's Retired",
@@ -3242,6 +3264,7 @@
   }
 
   var POSTS = [
+    {slug:"handsome-cleaner-coffee-deal", title:"He Showed Up To Clean The Mall. The Internet Gave Him A Coffee Deal.", keys:["handsome cleaner","coffee deal","luckin","chen jingfu","mall cleaner","movie star cleaner","shenyang","cleaning uncle","hu ge"]},
     {slug:"toilet-paper-roses", title:"The Intruder Who Left Toilet-Paper Roses", keys:["toilet paper roses","roses","intruder","stranger","bizarre"]},
     {slug:"orange-glo", title:"Orange Glo Wood Polish", keys:["orange glo post","wood polish post"]},
     {slug:"rag-rule", title:"Once It Touches The Toilet, It's Retired", keys:["rag rule","rag","cross contamination","toilet rag"]},
@@ -3617,7 +3640,7 @@
           if(window.innerWidth <= 860) setTimeout(function(){ closePanel(false); }, 450);
         });
       } else {
-        reply("That's the end of the shelf in that direction. The blog has 12 posts — want the list?",
+        reply("That's the end of the shelf in that direction. The blog has 13 posts — want the list?",
           [goAction("Open the blog", "blog", true)]);
       }
       return;
@@ -3629,7 +3652,7 @@
     else if(has(t, ["bizarre but true", "bizarre posts"])) filter = "bizarre";
     else if(has(t, ["all posts", "every post"])) filter = "all";
     if(filter && has(t, ["show", "filter", "only", "see", "open", "posts", "tips", "standards", "products", "bizarre"])){
-      var names = {all:"all 12 posts", standards:"the pro-standards posts",
+      var names = {all:"all 13 posts", standards:"the pro-standards posts",
                    products:"the products-we-use posts", turnover:"the turnover-tips posts",
                    bizarre:"the bizarre-but-true posts"};
       reply("Filtered the blog to " + names[filter] + " and took you there.", null, function(){
@@ -3813,7 +3836,7 @@
 
     /* blog list */
     if(has(t, ["blog", "articles", "posts", "cleaning tips", "tips"])){
-      reply("Notes From The Caddy — 12 posts from real jobs and the wildest true stories in cleaning: today's bizarre-but-true tale of the intruder who left toilet-paper roses, plus the rag rule, hospital bed corners, hard-water spots, baseboards, the guest-ready checklist, and the products we stake our name on. Want a topic, or the whole shelf?",
+      reply("Notes From The Caddy — 13 posts from real jobs and the wildest true stories in cleaning: today's bizarre-but-true tale of the handsome mall cleaner who landed a coffee deal, plus the intruder who left toilet-paper roses, the rag rule, hospital bed corners, hard-water spots, baseboards, the guest-ready checklist, and the products we stake our name on. Want a topic, or the whole shelf?",
         [goAction("Open the blog", "blog", true),
          ask("Bizarre but true", "Show bizarre but true posts"), ask("Turnover tips", "Show turnover tips"),
          ask("Pro standards", "Show pro standards"), ask("Products we use", "Show products we use")]);
