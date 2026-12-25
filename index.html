@@ -1831,10 +1831,10 @@
     <div class="wrap">
       <p class="kicker">The Clean City blog</p>
       <h2 class="section-title">Notes From The Caddy</h2>
-      <p class="lede">Thirteen posts from real jobs and the wildest true stories in cleaning — the rules, products, and details behind our standard. Pick a post to read it right here.</p>
+      <p class="lede">Fourteen posts from real jobs and the wildest true stories in cleaning — the rules, products, and details behind our standard. Pick a post to read it right here.</p>
 
       <div class="blog-filters" role="group" aria-label="Filter posts">
-        <button class="chip" type="button" data-filter="all" aria-pressed="true">All 13 posts</button>
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">All 14 posts</button>
         <button class="chip" type="button" data-filter="standards" aria-pressed="false">Pro standards</button>
         <button class="chip" type="button" data-filter="products" aria-pressed="false">Products we use</button>
         <button class="chip" type="button" data-filter="turnover" aria-pressed="false">Turnover tips</button>
@@ -1844,6 +1844,12 @@
       <article class="reader" id="reader" aria-live="polite"></article>
 
       <div class="post-grid" id="post-grid">
+        <article class="post-card" data-cat="turnover" data-post="turnover-clock">
+          <div class="meta">Turnover tips · Dec 25, 2026</div>
+          <h3>Checkout At 11, Check-In At 4: How Pros Beat The Turnover Clock</h3>
+          <p>Five hours sounds generous until the laundry, the shower glass, and one mystery stain enter the chat. The order of operations that keeps a flip guest-ready on time.</p>
+          <button class="read" type="button" data-read="turnover-clock">Read the post →</button>
+        </article>
         <article class="post-card" data-cat="bizarre" data-post="handsome-cleaner-coffee-deal">
           <div class="meta">Bizarre but true · Dec 24, 2026</div>
           <h3>He Showed Up To Clean The Mall. The Internet Gave Him A Coffee Deal.</h3>
@@ -1927,6 +1933,26 @@
   </section>
 
   <!-- POST TEMPLATES -->
+  <template id="tpl-turnover-clock">
+    <div class="meta"><span class="cat">Turnover tips</span><span>December 25, 2026</span><span>By Clean City Experts</span><span>3 min read</span></div>
+    <h3>Checkout At 11, Check-In At 4: How Pros Beat The Turnover Clock</h3>
+    <div class="body">
+      <p>Checkout at 11. Check-in at 4. Five whole hours — sounds luxurious, right up until you open the door and meet the laundry pile, the shower glass, and one mystery stain with main-character energy.</p>
+      <p>After 100+ Airbnb turnovers, here's the truth nobody puts in the listing photos: a fast flip isn't about moving faster. It's about starting the slow things first and letting the clock work for you.</p>
+      <h4>1. Laundry goes first. Always.</h4>
+      <p>Before a single spray bottle comes out, strip the beds and towels and get the first load running. Laundry is the one job that can't be rushed at the end — a dryer cycle does not care about your check-in time. While it runs, you clean. By the time the rooms are done, the linens are folding themselves into your schedule instead of against it.</p>
+      <h4>2. Let the chemicals do the heavy lifting</h4>
+      <p>Spray the shower, the oven, and the stovetop early, then walk away. Dwell time is free labor: while the product breaks down soap scum and baked-on grease, you're dusting, wiping, and resetting the next room. Scrubbing a dry stain is a workout. Scrubbing a soaked one is a wipe.</p>
+      <h4>3. Work top to bottom, back to front</h4>
+      <p>Ceiling fans and shelves before counters, counters before floors, and always toward the door. Gravity is undefeated — dust you knock down lands on surfaces you haven't cleaned yet, not the ones you just finished. Floors go last, every time, so you're not mopping your own footprints out of the unit.</p>
+      <h4>4. Flag problems in minute five, not hour four</h4>
+      <p>Broken lamp, missing remote, stain that needs a host decision — photograph it and send it the moment you see it. A host can approve a replacement in minutes at 11:15. At 3:45, that same message is a five-alarm fire. Early photos protect the guest experience, the host's rating, and your reputation in one move.</p>
+      <h4>5. The final walk goes the opposite direction</h4>
+      <p>When you think you're done, walk the unit backwards — start where you finished. Your eyes catch what familiarity hid: the hair on the bathroom tile, the crooked throw pillow, the thermostat still set to arctic. Then the smell check at the front door, because that's the first thing the next guest will judge, bag still in hand.</p>
+      <p>That's the whole secret: laundry first, dwell time working, gravity on your side, problems flagged early, and a final walk with fresh eyes. The clock doesn't get longer. You just stop fighting it.</p>
+      <p>Trust The Experts, See The Difference™ — Atlanta and South Metro Atlanta, call or text <a href="tel:+14706948917">(470) 694-8917</a>.</p>
+    </div>
+  </template>
   <template id="tpl-handsome-cleaner-coffee-deal">
     <div class="meta"><span class="cat">Bizarre but true</span><span>December 24, 2026</span><span>By Clean City Experts</span><span>3 min read</span></div>
     <h3>He Showed Up To Clean The Mall. The Internet Gave Him A Coffee Deal.</h3>
@@ -2570,8 +2596,9 @@
 </script>
 <script>
 (function(){
-  var order = ["handsome-cleaner-coffee-deal","toilet-paper-roses","orange-glo","rag-rule","bed-corners","comet","floor-cleaner","vacuum","hard-water","checklist","baseboards","medical","trash-can"];
+  var order = ["turnover-clock","handsome-cleaner-coffee-deal","toilet-paper-roses","orange-glo","rag-rule","bed-corners","comet","floor-cleaner","vacuum","hard-water","checklist","baseboards","medical","trash-can"];
   var titles = {
+    "turnover-clock":"Checkout At 11, Check-In At 4: How Pros Beat The Turnover Clock",
     "handsome-cleaner-coffee-deal":"He Showed Up To Clean The Mall. The Internet Gave Him A Coffee Deal.",
     "toilet-paper-roses":"The Intruder Who Left Toilet-Paper Roses",
     "orange-glo":"Orange Glo Wood Polish",
@@ -3264,6 +3291,7 @@
   }
 
   var POSTS = [
+    {slug:"turnover-clock", title:"Checkout At 11, Check-In At 4: How Pros Beat The Turnover Clock", keys:["turnover clock","checkout","check-in","flip timing","five hours","beat the clock"]},
     {slug:"handsome-cleaner-coffee-deal", title:"He Showed Up To Clean The Mall. The Internet Gave Him A Coffee Deal.", keys:["handsome cleaner","coffee deal","luckin","chen jingfu","mall cleaner","movie star cleaner","shenyang","cleaning uncle","hu ge"]},
     {slug:"toilet-paper-roses", title:"The Intruder Who Left Toilet-Paper Roses", keys:["toilet paper roses","roses","intruder","stranger","bizarre"]},
     {slug:"orange-glo", title:"Orange Glo Wood Polish", keys:["orange glo post","wood polish post"]},
@@ -3640,7 +3668,7 @@
           if(window.innerWidth <= 860) setTimeout(function(){ closePanel(false); }, 450);
         });
       } else {
-        reply("That's the end of the shelf in that direction. The blog has 13 posts — want the list?",
+        reply("That's the end of the shelf in that direction. The blog has 14 posts — want the list?",
           [goAction("Open the blog", "blog", true)]);
       }
       return;
@@ -3652,7 +3680,7 @@
     else if(has(t, ["bizarre but true", "bizarre posts"])) filter = "bizarre";
     else if(has(t, ["all posts", "every post"])) filter = "all";
     if(filter && has(t, ["show", "filter", "only", "see", "open", "posts", "tips", "standards", "products", "bizarre"])){
-      var names = {all:"all 13 posts", standards:"the pro-standards posts",
+      var names = {all:"all 14 posts", standards:"the pro-standards posts",
                    products:"the products-we-use posts", turnover:"the turnover-tips posts",
                    bizarre:"the bizarre-but-true posts"};
       reply("Filtered the blog to " + names[filter] + " and took you there.", null, function(){
@@ -3836,7 +3864,7 @@
 
     /* blog list */
     if(has(t, ["blog", "articles", "posts", "cleaning tips", "tips"])){
-      reply("Notes From The Caddy — 13 posts from real jobs and the wildest true stories in cleaning: today's bizarre-but-true tale of the handsome mall cleaner who landed a coffee deal, plus the intruder who left toilet-paper roses, the rag rule, hospital bed corners, hard-water spots, baseboards, the guest-ready checklist, and the products we stake our name on. Want a topic, or the whole shelf?",
+      reply("Notes From The Caddy — 14 posts from real jobs and the wildest true stories in cleaning: today's turnover-tips guide to beating the clock between an 11 checkout and a 4 check-in, plus the handsome mall cleaner who landed a coffee deal, the intruder who left toilet-paper roses, the rag rule, hospital bed corners, hard-water spots, baseboards, the guest-ready checklist, and the products we stake our name on. Want a topic, or the whole shelf?",
         [goAction("Open the blog", "blog", true),
          ask("Bizarre but true", "Show bizarre but true posts"), ask("Turnover tips", "Show turnover tips"),
          ask("Pro standards", "Show pro standards"), ask("Products we use", "Show products we use")]);
