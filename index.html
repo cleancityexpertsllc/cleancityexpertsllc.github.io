@@ -1831,10 +1831,10 @@
     <div class="wrap">
       <p class="kicker">The Clean City blog</p>
       <h2 class="section-title">Notes From The Caddy</h2>
-      <p class="lede">Fourteen posts from real jobs and the wildest true stories in cleaning — the rules, products, and details behind our standard. Pick a post to read it right here.</p>
+      <p class="lede">Fifteen posts from real jobs and the wildest true stories in cleaning — the rules, products, and details behind our standard. Pick a post to read it right here.</p>
 
       <div class="blog-filters" role="group" aria-label="Filter posts">
-        <button class="chip" type="button" data-filter="all" aria-pressed="true">All 14 posts</button>
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">All 15 posts</button>
         <button class="chip" type="button" data-filter="standards" aria-pressed="false">Pro standards</button>
         <button class="chip" type="button" data-filter="products" aria-pressed="false">Products we use</button>
         <button class="chip" type="button" data-filter="turnover" aria-pressed="false">Turnover tips</button>
@@ -1844,6 +1844,12 @@
       <article class="reader" id="reader" aria-live="polite"></article>
 
       <div class="post-grid" id="post-grid">
+        <article class="post-card" data-cat="products" data-post="microfiber-cloths">
+          <div class="meta">Products we use · Dec 26, 2026</div>
+          <h3>The Bottle Gets The Credit. The Cloth Does The Work.</h3>
+          <p>Sprays get the spotlight, but microfiber is what actually lifts the dirt, buffs the shine, and keeps one room from moving into the next. Why our caddy runs on stacks of cloths.</p>
+          <button class="read" type="button" data-read="microfiber-cloths">Read the post →</button>
+        </article>
         <article class="post-card" data-cat="turnover" data-post="turnover-clock">
           <div class="meta">Turnover tips · Dec 25, 2026</div>
           <h3>Checkout At 11, Check-In At 4: How Pros Beat The Turnover Clock</h3>
@@ -1933,6 +1939,30 @@
   </section>
 
   <!-- POST TEMPLATES -->
+  <template id="tpl-microfiber-cloths">
+    <div class="meta"><span class="cat">Products we use</span><span>December 26, 2026</span><span>By Clean City Experts</span><span>3 min read</span></div>
+    <h3>The Bottle Gets The Credit. The Cloth Does The Work.</h3>
+    <div class="body">
+      <p>Everybody wants to talk about the spray. Nobody wants to talk about the cloth — right up until they're pushing the same gray streak around a mirror for the fourth time, wondering why "clean" still looks like weather.</p>
+      <p>Here's the professional secret hiding in plain sight: the bottle loosens the dirt, but the cloth is what takes it away. A great product on a bad rag is just expensive smearing. That's why our caddy doesn't run on one heroic towel. It runs on stacks of microfiber — the same cloths you see in our videos, in hand on real jobs, not props bought for the camera.</p>
+      <h4>Why microfiber, specifically</h4>
+      <p>A cotton rag mostly moves water around and leaves lint behind as a souvenir. Microfiber is built differently: thousands of tiny split fibers grab dust, grease, and grime and hold onto them instead of redepositing them two inches to the left. Dry, it pulls dust off wood, blinds, and baseboards without sending it airborne. Damp, it lifts fingerprints off stainless and glass. Folded into quarters, one cloth gives you eight clean faces — which means eight chances to wipe with a fresh surface instead of the dirt you just picked up.</p>
+      <p>That last part is the whole game. Pros don't wipe harder. Pros wipe cleaner.</p>
+      <h4>How we run them on a job</h4>
+      <ul>
+        <li><strong>Fold, don't ball.</strong> A balled-up cloth gives you one dirty surface and no control. Folded flat, it glides, it buffs, and every flip is a fresh start.</li>
+        <li><strong>One cloth, one zone.</strong> Bathroom cloths stay in the bathroom. Kitchen cloths stay in the kitchen. And once a cloth touches the toilet, it's retired until it's been through a hot wash — that's the rag rule, and it is non-negotiable on a medical office night or an Airbnb flip at noon.</li>
+        <li><strong>Damp for cleaning, dry for the shine.</strong> The damp pass lifts the soil; the dry buff is what makes chrome, glass, and stainless look like new instead of merely wiped. Skip the buff and you've done the work without getting the credit.</li>
+        <li><strong>Fresh beats heroic.</strong> When a cloth is loaded, we swap it. Stocking by the pack — including the blue Cleanex 24-pack in our caddy — means a fresh one is always ready, and nobody is ever tempted to make one tired rag finish a whole unit.</li>
+      </ul>
+      <h4>The home version</h4>
+      <p>You don't need a professional caddy to steal this system. Buy two colors of microfiber: one color lives in the bathroom and never leaves it, the other handles kitchen and glass. Fold into quarters, flip to a clean face as you go, and retire anything that touches the toilet until it's washed hot. Your mirrors will stop streaking, your stainless will stop confessing every fingerprint, and you'll use less product doing it — because the cloth was doing more of the work than you thought.</p>
+      <p>The spray gets the credit. The cloth does the work. Now you know which one we'd never leave behind.</p>
+      <div class="callout"><b>Get the cloths from our caddy:</b> <a href="https://link.amazon/B031EeHUq" target="_blank" rel="nofollow sponsored noopener">Microfiber Cleaning Cloths on Amazon</a> and <a href="https://link.amazon/B0beaKnFq" target="_blank" rel="nofollow sponsored noopener">Cleanex Cloths 24-Pack (Blue) on Amazon</a> — the same cloths in hand on our jobs.</div>
+      <p class="affiliate-note">Disclosure: As an Amazon Associate, Clean City Experts earns from qualifying purchases made through links in this post. We only recommend products we actually use on the job.</p>
+      <p>Trust The Experts, See The Difference™ — Atlanta and South Metro Atlanta, call or text <a href="tel:+14706948917">(470) 694-8917</a>.</p>
+    </div>
+  </template>
   <template id="tpl-turnover-clock">
     <div class="meta"><span class="cat">Turnover tips</span><span>December 25, 2026</span><span>By Clean City Experts</span><span>3 min read</span></div>
     <h3>Checkout At 11, Check-In At 4: How Pros Beat The Turnover Clock</h3>
@@ -2596,8 +2626,9 @@
 </script>
 <script>
 (function(){
-  var order = ["turnover-clock","handsome-cleaner-coffee-deal","toilet-paper-roses","orange-glo","rag-rule","bed-corners","comet","floor-cleaner","vacuum","hard-water","checklist","baseboards","medical","trash-can"];
+  var order = ["microfiber-cloths","turnover-clock","handsome-cleaner-coffee-deal","toilet-paper-roses","orange-glo","rag-rule","bed-corners","comet","floor-cleaner","vacuum","hard-water","checklist","baseboards","medical","trash-can"];
   var titles = {
+    "microfiber-cloths":"The Bottle Gets The Credit. The Cloth Does The Work.",
     "turnover-clock":"Checkout At 11, Check-In At 4: How Pros Beat The Turnover Clock",
     "handsome-cleaner-coffee-deal":"He Showed Up To Clean The Mall. The Internet Gave Him A Coffee Deal.",
     "toilet-paper-roses":"The Intruder Who Left Toilet-Paper Roses",
@@ -3276,9 +3307,9 @@
      blurb:"Our lightweight bagless upright goes unit to unit — light enough for stairs and tight flips, strong enough for guest-ready floors."},
     {name:"Bar Keeper's Friend Soft Cleanser", keys:["bar keeper","barkeeper","soft cleanser","bkf"], url:"https://link.amazon/B0eEcpemu", post:"hard-water",
      blurb:"Bar Keeper's Friend Soft Cleanser is the hard-water lesson product. It breaks down mineral spots on stainless, chrome, and glass so fixtures shine like new — no harsh scrubbing."},
-    {name:"Cleanex Microfiber Cleaning Cloth (300gsm) (Pack of 24 Blue)", keys:["cleanex","24-pack","24 pack","blue cloth"], url:"https://link.amazon/B0beaKnFq", post:null,
+    {name:"Cleanex Microfiber Cleaning Cloth (300gsm) (Pack of 24 Blue)", keys:["cleanex","24-pack","24 pack","blue cloth"], url:"https://link.amazon/B0beaKnFq", post:"microfiber-cloths",
      blurb:"The blue Cleanex cloths are the ones you see in our videos, stocked by the 24-pack so a fresh one is always ready. And once a cloth touches the toilet, it's retired — that's the rag rule."},
-    {name:"Microfiber Cleaning Cloth for Kitchen & Households, Towels for Cars", keys:["microfiber","cloth","cloths","towel"], url:"https://link.amazon/B031EeHUq", post:null,
+    {name:"Microfiber Cleaning Cloth for Kitchen & Households, Towels for Cars", keys:["microfiber","cloth","cloths","towel"], url:"https://link.amazon/B031EeHUq", post:"microfiber-cloths",
      blurb:"Yes — these microfiber cloths are the ones you see in our videos, in hand on real jobs. Not props bought for the camera; if it wipes on screen, this is what's doing the wiping."},
     {name:"Orange Glo Wood 2-in-1", keys:["orange glo","wood polish","wood cleaner"], url:"https://link.amazon/B02Wvxhzo", post:"orange-glo",
      blurb:"Orange Glo Wood Furniture 2-in-1 cleans and polishes wood in one pass — and we run it on stainless steel too, for that streak-free appliance shine."}
@@ -3291,6 +3322,7 @@
   }
 
   var POSTS = [
+    {slug:"microfiber-cloths", title:"The Bottle Gets The Credit. The Cloth Does The Work.", keys:["microfiber cloths post","microfiber post","cleanex post","cloth does the work","bottle gets the credit","why microfiber"]},
     {slug:"turnover-clock", title:"Checkout At 11, Check-In At 4: How Pros Beat The Turnover Clock", keys:["turnover clock","checkout","check-in","flip timing","five hours","beat the clock"]},
     {slug:"handsome-cleaner-coffee-deal", title:"He Showed Up To Clean The Mall. The Internet Gave Him A Coffee Deal.", keys:["handsome cleaner","coffee deal","luckin","chen jingfu","mall cleaner","movie star cleaner","shenyang","cleaning uncle","hu ge"]},
     {slug:"toilet-paper-roses", title:"The Intruder Who Left Toilet-Paper Roses", keys:["toilet paper roses","roses","intruder","stranger","bizarre"]},
@@ -3668,7 +3700,7 @@
           if(window.innerWidth <= 860) setTimeout(function(){ closePanel(false); }, 450);
         });
       } else {
-        reply("That's the end of the shelf in that direction. The blog has 14 posts — want the list?",
+        reply("That's the end of the shelf in that direction. The blog has 15 posts — want the list?",
           [goAction("Open the blog", "blog", true)]);
       }
       return;
@@ -3680,7 +3712,7 @@
     else if(has(t, ["bizarre but true", "bizarre posts"])) filter = "bizarre";
     else if(has(t, ["all posts", "every post"])) filter = "all";
     if(filter && has(t, ["show", "filter", "only", "see", "open", "posts", "tips", "standards", "products", "bizarre"])){
-      var names = {all:"all 14 posts", standards:"the pro-standards posts",
+      var names = {all:"all 15 posts", standards:"the pro-standards posts",
                    products:"the products-we-use posts", turnover:"the turnover-tips posts",
                    bizarre:"the bizarre-but-true posts"};
       reply("Filtered the blog to " + names[filter] + " and took you there.", null, function(){
@@ -3864,7 +3896,7 @@
 
     /* blog list */
     if(has(t, ["blog", "articles", "posts", "cleaning tips", "tips"])){
-      reply("Notes From The Caddy — 14 posts from real jobs and the wildest true stories in cleaning: today's turnover-tips guide to beating the clock between an 11 checkout and a 4 check-in, plus the handsome mall cleaner who landed a coffee deal, the intruder who left toilet-paper roses, the rag rule, hospital bed corners, hard-water spots, baseboards, the guest-ready checklist, and the products we stake our name on. Want a topic, or the whole shelf?",
+      reply("Notes From The Caddy — 15 posts from real jobs and the wildest true stories in cleaning: today's products-we-use guide to why the cloth does the work, yesterday's turnover-tips guide to beating the clock between an 11 checkout and a 4 check-in, plus the handsome mall cleaner who landed a coffee deal, the intruder who left toilet-paper roses, the rag rule, hospital bed corners, hard-water spots, baseboards, the guest-ready checklist, and the products we stake our name on. Want a topic, or the whole shelf?",
         [goAction("Open the blog", "blog", true),
          ask("Bizarre but true", "Show bizarre but true posts"), ask("Turnover tips", "Show turnover tips"),
          ask("Pro standards", "Show pro standards"), ask("Products we use", "Show products we use")]);
