@@ -1831,10 +1831,10 @@
     <div class="wrap">
       <p class="kicker">The Clean City blog</p>
       <h2 class="section-title">Notes From The Caddy</h2>
-      <p class="lede">Seventeen posts from real jobs and the wildest true stories in cleaning — the rules, products, and details behind our standard. Pick a post to read it right here.</p>
+      <p class="lede">Eighteen posts from real jobs and the wildest true stories in cleaning — the rules, products, and details behind our standard. Pick a post to read it right here.</p>
 
       <div class="blog-filters" role="group" aria-label="Filter posts">
-        <button class="chip" type="button" data-filter="all" aria-pressed="true">All 17 posts</button>
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">All 18 posts</button>
         <button class="chip" type="button" data-filter="standards" aria-pressed="false">Pro standards</button>
         <button class="chip" type="button" data-filter="products" aria-pressed="false">Products we use</button>
         <button class="chip" type="button" data-filter="turnover" aria-pressed="false">Turnover tips</button>
@@ -1844,6 +1844,12 @@
       <article class="reader" id="reader" aria-live="polite"></article>
 
       <div class="post-grid" id="post-grid">
+        <article class="post-card" data-cat="turnover" data-post="first-sixty-seconds">
+          <div class="meta">Turnover tips · Dec 29, 2026</div>
+          <h3>The First 60 Seconds: Turnover Details Guests Judge Before They Unpack</h3>
+          <p>Guests form their verdict at the front door — smell, light, temperature, and the little resets that say somebody cared. The 60-second standard behind a five-star flip.</p>
+          <button class="read" type="button" data-read="first-sixty-seconds">Read the post →</button>
+        </article>
         <article class="post-card" data-cat="bizarre" data-post="alligator-extra-night">
           <div class="meta">Bizarre but true · Dec 28, 2026</div>
           <h3>Checkout Was Over. The Alligator Stayed For An Extra Night.</h3>
@@ -1951,6 +1957,27 @@
   </section>
 
   <!-- POST TEMPLATES -->
+  <template id="tpl-first-sixty-seconds">
+    <div class="meta"><span class="cat">Turnover tips</span><span>December 29, 2026</span><span>By Clean City Experts</span><span>3 min read</span></div>
+    <h3>The First 60 Seconds: Turnover Details Guests Judge Before They Unpack</h3>
+    <div class="body">
+      <p>A guest does not need a full tour to decide how a stay is going to feel. They decide at the front door, bag still in hand, in about sixty seconds.</p>
+      <p>The air hits first. Then the light. Then the temperature. Then their eyes start the quiet audit every traveler runs: Is this place cared for, or just cleaned at? After 100+ Airbnb turnovers across Atlanta and South Metro Atlanta, we can tell you those are two different standards — and guests can smell the difference. Literally.</p>
+      <h4>1. The smell test is pass/fail</h4>
+      <p>Fresh does not mean perfumed. A unit that reeks of fragrance reads as a cover-up; a unit that smells like nothing at all reads as clean. We air the space out during the flip, take the trash all the way out (not to a can by the door), and check the usual suspects guests find before hosts do: the fridge, the microwave, the disposal, and the bathroom trash. If the first breath is neutral, the stay starts ahead.</p>
+      <h4>2. Light like somebody lives here</h4>
+      <p>One bulb out in a bathroom vanity will get mentioned in a review. So will a dark entry at a 9 p.m. check-in. During the reset we flip every switch, replace what is dead when spares are on hand, and leave a welcoming light on for late arrivals. It costs almost nothing, and it tells a tired traveler: we were expecting you.</p>
+      <h4>3. Set the temperature for a human, not a storage unit</h4>
+      <p>Walking into a unit set to arctic — or sauna — is an instant mood tax. We leave the thermostat at a comfortable, season-appropriate setting so the first minute feels like arrival, not adjustment. Small detail, outsized first impression.</p>
+      <h4>4. The reset details that whisper "cared for"</h4>
+      <p>This is where five stars hide. Remotes lined up where the guest will look for them, not buried in a couch cushion. Coffee and filters stocked and visible. Toilet paper folded or at least full, with a spare in sight. Towels straight, pillows fluffed, throw blanket folded like it means it. Chargers and cords untangled. None of this is cleaning, exactly — it is staging the feeling that the last guest never existed and this guest was the plan all along.</p>
+      <h4>5. Check the things guests touch first</h4>
+      <p>Door handle, light switches, faucet handles, toilet handle, shower controls. These are the fingerprints of the previous stay, and they are the first surfaces a new guest puts hands on. A flip can have spotless floors and still feel used if the touchpoints were skipped. We wipe them every time, because "guest-ready" is something you feel with your hands before you see it with your eyes.</p>
+      <h4>The home version</h4>
+      <p>Hosting family this season? Steal the 60-second standard. Stand outside your own front door, walk in like a guest, and take the first breath, the first look, the first touch. Fix what that minute tells you — a bulb, a smell, a cluttered entry — before you deep-clean anything else. That minute is the review. The rest is supporting evidence.</p>
+      <p>Trust The Experts, See The Difference™ — Atlanta and South Metro Atlanta, call or text <a href="tel:+14706948917">(470) 694-8917</a>.</p>
+    </div>
+  </template>
   <template id="tpl-alligator-extra-night">
     <div class="meta"><span class="cat">Bizarre but true</span><span>December 28, 2026</span><span>By Clean City Experts</span><span>3 min read</span></div>
     <h3>Checkout Was Over. The Alligator Stayed For An Extra Night.</h3>
@@ -2686,8 +2713,9 @@
 </script>
 <script>
 (function(){
-  var order = ["alligator-extra-night","photo-proof","microfiber-cloths","turnover-clock","handsome-cleaner-coffee-deal","toilet-paper-roses","orange-glo","rag-rule","bed-corners","comet","floor-cleaner","vacuum","hard-water","checklist","baseboards","medical","trash-can"];
+  var order = ["first-sixty-seconds","alligator-extra-night","photo-proof","microfiber-cloths","turnover-clock","handsome-cleaner-coffee-deal","toilet-paper-roses","orange-glo","rag-rule","bed-corners","comet","floor-cleaner","vacuum","hard-water","checklist","baseboards","medical","trash-can"];
   var titles = {
+    "first-sixty-seconds":"The First 60 Seconds: Turnover Details Guests Judge Before They Unpack",
     "alligator-extra-night":"Checkout Was Over. The Alligator Stayed For An Extra Night.",
     "photo-proof":"238 Photos, Two Houses, Zero Guesswork: Why Pros Document The Clean",
     "microfiber-cloths":"The Bottle Gets The Credit. The Cloth Does The Work.",
@@ -3384,6 +3412,7 @@
   }
 
   var POSTS = [
+    {slug:"first-sixty-seconds", title:"The First 60 Seconds: Turnover Details Guests Judge Before They Unpack", keys:["first 60 seconds","first sixty seconds","sixty seconds","60-second standard","guests judge","smell test","first impression post","before they unpack"]},
     {slug:"alligator-extra-night", title:"Checkout Was Over. The Alligator Stayed For An Extra Night.", keys:["alligator","wally","gator","under the bed","motel alligator","extra night"]},
     {slug:"photo-proof", title:"238 Photos, Two Houses, Zero Guesswork: Why Pros Document The Clean", keys:["photo proof","238 photos","document the clean","documentation","proof"]},
     {slug:"microfiber-cloths", title:"The Bottle Gets The Credit. The Cloth Does The Work.", keys:["microfiber cloths post","microfiber post","cleanex post","cloth does the work","bottle gets the credit","why microfiber"]},
@@ -3764,7 +3793,7 @@
           if(window.innerWidth <= 860) setTimeout(function(){ closePanel(false); }, 450);
         });
       } else {
-        reply("That's the end of the shelf in that direction. The blog has 17 posts — want the list?",
+        reply("That's the end of the shelf in that direction. The blog has 18 posts — want the list?",
           [goAction("Open the blog", "blog", true)]);
       }
       return;
@@ -3776,7 +3805,7 @@
     else if(has(t, ["bizarre but true", "bizarre posts"])) filter = "bizarre";
     else if(has(t, ["all posts", "every post"])) filter = "all";
     if(filter && has(t, ["show", "filter", "only", "see", "open", "posts", "tips", "standards", "products", "bizarre"])){
-      var names = {all:"all 17 posts", standards:"the pro-standards posts",
+      var names = {all:"all 18 posts", standards:"the pro-standards posts",
                    products:"the products-we-use posts", turnover:"the turnover-tips posts",
                    bizarre:"the bizarre-but-true posts"};
       reply("Filtered the blog to " + names[filter] + " and took you there.", null, function(){
@@ -3960,7 +3989,7 @@
 
     /* blog list */
     if(has(t, ["blog", "articles", "posts", "cleaning tips", "tips"])){
-      reply("Notes From The Caddy — 17 posts from real jobs and the wildest true stories in cleaning: today's bizarre-but-true story of Wally, the alligator who stayed an extra night under a Michigan motel bed, yesterday's pro-standards guide to documenting the clean — 238 photos across two houses, zero guesswork — plus the cloth that does the work, beating the turnover clock between an 11 checkout and a 4 check-in, the handsome mall cleaner who landed a coffee deal, the intruder who left toilet-paper roses, the rag rule, hospital bed corners, hard-water spots, baseboards, the guest-ready checklist, and the products we stake our name on. Want a topic, or the whole shelf?",
+      reply("Notes From The Caddy — 18 posts from real jobs and the wildest true stories in cleaning: today's turnover-tips guide to the first 60 seconds guests judge before they unpack, yesterday's bizarre-but-true story of Wally, the alligator who stayed an extra night under a Michigan motel bed, plus the pro-standards guide to documenting the clean — 238 photos across two houses, zero guesswork — the cloth that does the work, beating the turnover clock between an 11 checkout and a 4 check-in, the handsome mall cleaner who landed a coffee deal, the intruder who left toilet-paper roses, the rag rule, hospital bed corners, hard-water spots, baseboards, the guest-ready checklist, and the products we stake our name on. Want a topic, or the whole shelf?",
         [goAction("Open the blog", "blog", true),
          ask("Bizarre but true", "Show bizarre but true posts"), ask("Turnover tips", "Show turnover tips"),
          ask("Pro standards", "Show pro standards"), ask("Products we use", "Show products we use")]);
