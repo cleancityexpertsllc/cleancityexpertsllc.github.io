@@ -1932,10 +1932,10 @@
     <div class="wrap">
       <p class="kicker">The Clean City blog</p>
       <h2 class="section-title">Notes From The Caddy</h2>
-      <p class="lede">Eighteen posts from real jobs and the wildest true stories in cleaning — the rules, products, and details behind our standard. Pick a post to read it right here.</p>
+      <p class="lede">Nineteen posts from real jobs and the wildest true stories in cleaning — the rules, products, and details behind our standard. Pick a post to read it right here.</p>
 
       <div class="blog-filters" role="group" aria-label="Filter posts">
-        <button class="chip" type="button" data-filter="all" aria-pressed="true">All 18 posts</button>
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">All 19 posts</button>
         <button class="chip" type="button" data-filter="standards" aria-pressed="false">Pro standards</button>
         <button class="chip" type="button" data-filter="products" aria-pressed="false">Products we use</button>
         <button class="chip" type="button" data-filter="turnover" aria-pressed="false">Turnover tips</button>
@@ -1945,6 +1945,12 @@
       <article class="reader" id="reader" aria-live="polite"></article>
 
       <div class="post-grid" id="post-grid">
+        <article class="post-card" data-cat="products" data-post="lysol-mango">
+          <div class="meta">Products we use · Dec 30, 2026</div>
+          <h3>Mango In The Caddy: Why Our All-Purpose Spray Earns Its Spot</h3>
+          <p>One bottle that works the kitchen and the bathroom without smelling like a chemistry set. Why Lysol All Purpose Cleaner Spray — Mango made our caddy, and how we run it on real flips.</p>
+          <button class="read" type="button" data-read="lysol-mango">Read the post →</button>
+        </article>
         <article class="post-card" data-cat="turnover" data-post="first-sixty-seconds">
           <div class="meta">Turnover tips · Dec 29, 2026</div>
           <h3>The First 60 Seconds: Turnover Details Guests Judge Before They Unpack</h3>
@@ -2058,6 +2064,29 @@
   </section>
 
   <!-- POST TEMPLATES -->
+  <template id="tpl-lysol-mango">
+    <div class="meta"><span class="cat">Products we use</span><span>December 30, 2026</span><span>By Clean City Experts</span><span>3 min read</span></div>
+    <h3>Mango In The Caddy: Why Our All-Purpose Spray Earns Its Spot</h3>
+    <div class="body">
+      <p>Every caddy has a bottle that does the glamorous work, and a bottle that does the actual work. The glamorous one gets the before-and-after photo. The actual one quietly handles the counters, the sinks, the handles, and every sticky mystery a checkout leaves behind.</p>
+      <p>In our caddy, that second bottle is Lysol All Purpose Cleaner Spray — Mango, 32 oz. It just joined Shop Our Caddy on this site, so today it gets its introduction properly: what it is, where we use it, and the one rule that makes any all-purpose spray work better than the label promises.</p>
+      <h4>Why an all-purpose spray earns caddy space</h4>
+      <p>A turnover is a race against a clock with a guest at the end of it. Between an 11 a.m. checkout and a 4 p.m. check-in, nobody has time to walk back to the car for a different bottle for every surface. A good multi-surface spray is the utility player: kitchen counters after the last guest's cooking, bathroom counters and sinks, and the high-touch spots — handles, switches, faucet bases — that the next guest will put hands on in the first minute.</p>
+      <p>That is exactly the job this bottle does for us. It is our multi-surface disinfectant and degreaser for kitchen and bathroom counters, sinks, and high-touch spots. Spray, let it work, wipe — clean, sanitized, and smelling fresh for the next guest.</p>
+      <h4>The mango part is not a gimmick</h4>
+      <p>Here is a professional truth we wrote about just yesterday: fresh does not mean perfumed. A unit that reeks of fragrance reads as a cover-up. But a clean, light scent after a real clean reads as cared for — and mango lands on the right side of that line. It smells like somebody was just here doing the work, not like somebody sprayed the room and left.</p>
+      <p>You have actually seen this bottle work. On our baseboard clean, the spray went down first and the suds did their job before the wipe ever touched the board. That sequence is the whole lesson, which brings us to the rule.</p>
+      <h4>Spray, wait, then wipe</h4>
+      <p>Most people spray and immediately wipe, which means the cloth does all the work and the product never gets its turn. We run it the other way: spray the surface, give it a moment to work while we move to the next spot, then come back and wipe. The dwell is where grease loosens and grime lets go. Wiping too soon is just expensive smearing — and our microfiber cloths deserve better than that.</p>
+      <p>Two more house rules, because professional means careful: follow the label for the surface you are on, test delicate finishes in a hidden spot first, and never mix cleaners. One product, used right, beats three products fighting each other.</p>
+      <h4>The home version</h4>
+      <p>Keep one all-purpose spray where the messes actually happen — under the kitchen sink, not in a closet two rooms away. Spray the counters and the high-touch spots, let it sit while you unload the dishwasher or start the trash pull, then wipe with a clean cloth. Kitchen first, bathroom second, and a fresh cloth face for each. That is the same order we run on a flip, scaled down to a Tuesday.</p>
+      <p>The bottle that does the actual work rarely gets the credit. Today it does. Mango in the caddy, guest-ready on the counter.</p>
+      <p>Get it from our caddy: <a href="https://link.amazon/B03vBqEf0" target="_blank" rel="nofollow sponsored noopener">Lysol All Purpose Cleaner Spray — Mango, 32 oz</a>.</p>
+      <p>Disclosure: As an Amazon Associate, Clean City Experts earns from qualifying purchases made through links in this post. We only recommend products we actually use on the job.</p>
+      <p>Trust The Experts, See The Difference™ — Atlanta and South Metro Atlanta, call or text (470) 694-8917.</p>
+    </div>
+  </template>
   <template id="tpl-first-sixty-seconds">
     <div class="meta"><span class="cat">Turnover tips</span><span>December 29, 2026</span><span>By Clean City Experts</span><span>3 min read</span></div>
     <h3>The First 60 Seconds: Turnover Details Guests Judge Before They Unpack</h3>
@@ -2814,8 +2843,9 @@
 </script>
 <script>
 (function(){
-  var order = ["first-sixty-seconds","alligator-extra-night","photo-proof","microfiber-cloths","turnover-clock","handsome-cleaner-coffee-deal","toilet-paper-roses","orange-glo","rag-rule","bed-corners","comet","floor-cleaner","vacuum","hard-water","checklist","baseboards","medical","trash-can"];
+  var order = ["lysol-mango","first-sixty-seconds","alligator-extra-night","photo-proof","microfiber-cloths","turnover-clock","handsome-cleaner-coffee-deal","toilet-paper-roses","orange-glo","rag-rule","bed-corners","comet","floor-cleaner","vacuum","hard-water","checklist","baseboards","medical","trash-can"];
   var titles = {
+    "lysol-mango":"Mango In The Caddy: Why Our All-Purpose Spray Earns Its Spot",
     "first-sixty-seconds":"The First 60 Seconds: Turnover Details Guests Judge Before They Unpack",
     "alligator-extra-night":"Checkout Was Over. The Alligator Stayed For An Extra Night.",
     "photo-proof":"238 Photos, Two Houses, Zero Guesswork: Why Pros Document The Clean",
@@ -3503,7 +3533,9 @@
     {name:"Microfiber Cleaning Cloth for Kitchen & Households, Towels for Cars", keys:["microfiber","cloth","cloths","towel"], url:"https://link.amazon/B031EeHUq", post:"microfiber-cloths",
      blurb:"Yes — these microfiber cloths are the ones you see in our videos, in hand on real jobs. Not props bought for the camera; if it wipes on screen, this is what's doing the wiping."},
     {name:"Orange Glo Wood 2-in-1", keys:["orange glo","wood polish","wood cleaner"], url:"https://link.amazon/B02Wvxhzo", post:"orange-glo",
-     blurb:"Orange Glo Wood Furniture 2-in-1 cleans and polishes wood in one pass — and we run it on stainless steel too, for that streak-free appliance shine."}
+     blurb:"Orange Glo Wood Furniture 2-in-1 cleans and polishes wood in one pass — and we run it on stainless steel too, for that streak-free appliance shine."},
+    {name:"Lysol All Purpose Cleaner Spray — Mango", keys:["lysol","mango","all purpose","all-purpose"], url:"https://link.amazon/B03vBqEf0", post:"lysol-mango",
+     blurb:"Lysol All Purpose Cleaner Spray — Mango is our multi-surface disinfectant and degreaser for kitchen and bathroom counters, sinks, and high-touch spots. Spray, let it work, wipe — clean, sanitized, and smelling fresh for the next guest."}
   ];
   function matchProduct(t){
     for(var i = 0; i < PRODUCTS.length; i++){
@@ -3513,6 +3545,7 @@
   }
 
   var POSTS = [
+    {slug:"lysol-mango", title:"Mango In The Caddy: Why Our All-Purpose Spray Earns Its Spot", keys:["lysol mango","mango in the caddy","lysol post","all-purpose spray post","all purpose spray post","mango bottle"]},
     {slug:"first-sixty-seconds", title:"The First 60 Seconds: Turnover Details Guests Judge Before They Unpack", keys:["first 60 seconds","first sixty seconds","sixty seconds","60-second standard","guests judge","smell test","first impression post","before they unpack"]},
     {slug:"alligator-extra-night", title:"Checkout Was Over. The Alligator Stayed For An Extra Night.", keys:["alligator","wally","gator","under the bed","motel alligator","extra night"]},
     {slug:"photo-proof", title:"238 Photos, Two Houses, Zero Guesswork: Why Pros Document The Clean", keys:["photo proof","238 photos","document the clean","documentation","proof"]},
@@ -3894,7 +3927,7 @@
           if(window.innerWidth <= 860) setTimeout(function(){ closePanel(false); }, 450);
         });
       } else {
-        reply("That's the end of the shelf in that direction. The blog has 18 posts — want the list?",
+        reply("That's the end of the shelf in that direction. The blog has 19 posts — want the list?",
           [goAction("Open the blog", "blog", true)]);
       }
       return;
@@ -3906,7 +3939,7 @@
     else if(has(t, ["bizarre but true", "bizarre posts"])) filter = "bizarre";
     else if(has(t, ["all posts", "every post"])) filter = "all";
     if(filter && has(t, ["show", "filter", "only", "see", "open", "posts", "tips", "standards", "products", "bizarre"])){
-      var names = {all:"all 18 posts", standards:"the pro-standards posts",
+      var names = {all:"all 19 posts", standards:"the pro-standards posts",
                    products:"the products-we-use posts", turnover:"the turnover-tips posts",
                    bizarre:"the bizarre-but-true posts"};
       reply("Filtered the blog to " + names[filter] + " and took you there.", null, function(){
@@ -4090,7 +4123,7 @@
 
     /* blog list */
     if(has(t, ["blog", "articles", "posts", "cleaning tips", "tips"])){
-      reply("Notes From The Caddy — 18 posts from real jobs and the wildest true stories in cleaning: today's turnover-tips guide to the first 60 seconds guests judge before they unpack, yesterday's bizarre-but-true story of Wally, the alligator who stayed an extra night under a Michigan motel bed, plus the pro-standards guide to documenting the clean — 238 photos across two houses, zero guesswork — the cloth that does the work, beating the turnover clock between an 11 checkout and a 4 check-in, the handsome mall cleaner who landed a coffee deal, the intruder who left toilet-paper roses, the rag rule, hospital bed corners, hard-water spots, baseboards, the guest-ready checklist, and the products we stake our name on. Want a topic, or the whole shelf?",
+      reply("Notes From The Caddy — 19 posts from real jobs and the wildest true stories in cleaning: today's products-we-use guide to the mango bottle that does the actual work in our caddy, yesterday's turnover-tips guide to the first 60 seconds guests judge before they unpack, the bizarre-but-true story of Wally, the alligator who stayed an extra night under a Michigan motel bed, plus the pro-standards guide to documenting the clean — 238 photos across two houses, zero guesswork — the cloth that does the work, beating the turnover clock between an 11 checkout and a 4 check-in, the handsome mall cleaner who landed a coffee deal, the intruder who left toilet-paper roses, the rag rule, hospital bed corners, hard-water spots, baseboards, the guest-ready checklist, and the products we stake our name on. Want a topic, or the whole shelf?",
         [goAction("Open the blog", "blog", true),
          ask("Bizarre but true", "Show bizarre but true posts"), ask("Turnover tips", "Show turnover tips"),
          ask("Pro standards", "Show pro standards"), ask("Products we use", "Show products we use")]);
