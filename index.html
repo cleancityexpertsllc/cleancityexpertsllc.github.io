@@ -1934,10 +1934,10 @@
     <div class="wrap">
       <p class="kicker">The Clean City blog</p>
       <h2 class="section-title">Notes From The Caddy</h2>
-      <p class="lede">Nineteen posts from real jobs and the wildest true stories in cleaning — the rules, products, and details behind our standard. Pick a post to read it right here.</p>
+      <p class="lede">Twenty posts from real jobs and the wildest true stories in cleaning — the rules, products, and details behind our standard. Pick a post to read it right here.</p>
 
       <div class="blog-filters" role="group" aria-label="Filter posts">
-        <button class="chip" type="button" data-filter="all" aria-pressed="true">All 19 posts</button>
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">All 20 posts</button>
         <button class="chip" type="button" data-filter="standards" aria-pressed="false">Pro standards</button>
         <button class="chip" type="button" data-filter="products" aria-pressed="false">Products we use</button>
         <button class="chip" type="button" data-filter="turnover" aria-pressed="false">Turnover tips</button>
@@ -1947,6 +1947,12 @@
       <article class="reader" id="reader" aria-live="polite"></article>
 
       <div class="post-grid" id="post-grid">
+        <article class="post-card" data-cat="standards" data-post="last-walk">
+          <div class="meta">Pro standards · Dec 31, 2026</div>
+          <h3>The Last Walk Is The Real Clean: Why Pros Check After The Car Is Packed</h3>
+          <p>Anybody can call a room done while the mop is still in their hand. The professional standard is the empty-handed walk after everything is packed — when the stray hair, the missed handle, and the crooked pillow finally confess.</p>
+          <button class="read" type="button" data-read="last-walk">Read the post →</button>
+        </article>
         <article class="post-card" data-cat="products" data-post="lysol-mango">
           <div class="meta">Products we use · Dec 30, 2026</div>
           <h3>Mango In The Caddy: Why Our All-Purpose Spray Earns Its Spot</h3>
@@ -2066,6 +2072,25 @@
   </section>
 
   <!-- POST TEMPLATES -->
+  <template id="tpl-last-walk">
+    <div class="meta"><span class="cat">Pro standards</span><span>December 31, 2026</span><span>By Clean City Experts</span><span>3 min read</span></div>
+    <h3>The Last Walk Is The Real Clean: Why Pros Check After The Car Is Packed</h3>
+    <div class="body">
+      <p>Here is a professional secret that sounds backwards: a clean is not finished when the cleaning stops. It is finished when somebody walks the whole space with empty hands and finds nothing left to fix.</p>
+      <p>That last walk is the real clean. Everything before it is effort. The walk is proof.</p>
+      <h4>Why the car gets packed first</h4>
+      <p>It is tempting to inspect while you work, cloth in one hand, spray in the other, already halfway to the next job in your head. That is exactly when your eyes start lying to you. You see the room you intended to leave, not the room you are actually leaving.</p>
+      <p>So we pack first. Supplies out, trash out, car loaded. Then we come back in with nothing to carry and one job only: look. No tools to hide behind, no "I'll get that on my way out" — because we already went out. Whatever the walk finds gets fixed on the spot, and then we walk it again.</p>
+      <p>A stray hair on a bedsheet does not care how hard you scrubbed the shower. A fingerprint on the fridge handle does not care that the floors shine. Guests judge what they touch and what they see first, so the last walk checks exactly that: beds and shower floors for hair, appliance handles and faucet bases for prints, pillows straight, trash cans with the bag tied neat and the top of the can wiped clean.</p>
+      <h4>Small details, loud opinions</h4>
+      <p>The details on the last walk are small, but they talk loud. A trash bag knotted and tucked so the can looks finished says somebody cared. Crumbs under a desk say nobody looked down. A thermostat set to arctic, a light left blazing in an empty room, a door not quite latched — none of these are cleaning failures, exactly. They are finishing failures, and finishing is where professional separates from almost.</p>
+      <p>That is why gloves stay on, why handles get wiped on every clean and not just the deep ones, and why the walk goes room by room in the same order every time. A routine you can repeat on your tiredest day beats a burst of energy you can only summon on your best one. Standards are what you do when nobody is watching and the clock is not your friend.</p>
+      <h4>The home version</h4>
+      <p>Steal this before your New Year's guests arrive tonight. Finish cleaning, put every supply away, then walk your home from the front door the way a guest will — empty-handed, slowly, room by room. Check the bathroom mirror at guest height, the fridge handle, the trash can top, the bed your guest will actually sleep in. You will find three things your cleaning eyes skipped. Fix those three, and your home will feel more cared for than another hour of scrubbing would have made it.</p>
+      <p>Anybody can clean a room. Professionals leave a room that passes inspection after the car is already packed.</p>
+      <p>Trust The Experts, See The Difference™ — Atlanta and South Metro Atlanta, call or text (470) 694-8917.</p>
+    </div>
+  </template>
   <template id="tpl-lysol-mango">
     <div class="meta"><span class="cat">Products we use</span><span>December 30, 2026</span><span>By Clean City Experts</span><span>3 min read</span></div>
     <h3>Mango In The Caddy: Why Our All-Purpose Spray Earns Its Spot</h3>
@@ -2845,8 +2870,9 @@
 </script>
 <script>
 (function(){
-  var order = ["lysol-mango","first-sixty-seconds","alligator-extra-night","photo-proof","microfiber-cloths","turnover-clock","handsome-cleaner-coffee-deal","toilet-paper-roses","orange-glo","rag-rule","bed-corners","comet","floor-cleaner","vacuum","hard-water","checklist","baseboards","medical","trash-can"];
+  var order = ["last-walk","lysol-mango","first-sixty-seconds","alligator-extra-night","photo-proof","microfiber-cloths","turnover-clock","handsome-cleaner-coffee-deal","toilet-paper-roses","orange-glo","rag-rule","bed-corners","comet","floor-cleaner","vacuum","hard-water","checklist","baseboards","medical","trash-can"];
   var titles = {
+    "last-walk":"The Last Walk Is The Real Clean: Why Pros Check After The Car Is Packed",
     "lysol-mango":"Mango In The Caddy: Why Our All-Purpose Spray Earns Its Spot",
     "first-sixty-seconds":"The First 60 Seconds: Turnover Details Guests Judge Before They Unpack",
     "alligator-extra-night":"Checkout Was Over. The Alligator Stayed For An Extra Night.",
@@ -3547,6 +3573,7 @@
   }
 
   var POSTS = [
+    {slug:"last-walk", title:"The Last Walk Is The Real Clean: Why Pros Check After The Car Is Packed", keys:["last walk","final walkthrough","empty-handed walk","car is packed","pro standards post","finishing standard"]},
     {slug:"lysol-mango", title:"Mango In The Caddy: Why Our All-Purpose Spray Earns Its Spot", keys:["lysol mango","mango in the caddy","lysol post","all-purpose spray post","all purpose spray post","mango bottle"]},
     {slug:"first-sixty-seconds", title:"The First 60 Seconds: Turnover Details Guests Judge Before They Unpack", keys:["first 60 seconds","first sixty seconds","sixty seconds","60-second standard","guests judge","smell test","first impression post","before they unpack"]},
     {slug:"alligator-extra-night", title:"Checkout Was Over. The Alligator Stayed For An Extra Night.", keys:["alligator","wally","gator","under the bed","motel alligator","extra night"]},
@@ -3929,7 +3956,7 @@
           if(window.innerWidth <= 860) setTimeout(function(){ closePanel(false); }, 450);
         });
       } else {
-        reply("That's the end of the shelf in that direction. The blog has 19 posts — want the list?",
+        reply("That's the end of the shelf in that direction. The blog has 20 posts — want the list?",
           [goAction("Open the blog", "blog", true)]);
       }
       return;
@@ -3941,7 +3968,7 @@
     else if(has(t, ["bizarre but true", "bizarre posts"])) filter = "bizarre";
     else if(has(t, ["all posts", "every post"])) filter = "all";
     if(filter && has(t, ["show", "filter", "only", "see", "open", "posts", "tips", "standards", "products", "bizarre"])){
-      var names = {all:"all 19 posts", standards:"the pro-standards posts",
+      var names = {all:"all 20 posts", standards:"the pro-standards posts",
                    products:"the products-we-use posts", turnover:"the turnover-tips posts",
                    bizarre:"the bizarre-but-true posts"};
       reply("Filtered the blog to " + names[filter] + " and took you there.", null, function(){
@@ -4130,7 +4157,7 @@
 
     /* blog list */
     if(has(t, ["blog", "articles", "posts", "cleaning tips", "tips"])){
-      reply("Notes From The Caddy — 19 posts from real jobs and the wildest true stories in cleaning: today's products-we-use guide to the mango bottle that does the actual work in our caddy, yesterday's turnover-tips guide to the first 60 seconds guests judge before they unpack, the bizarre-but-true story of Wally, the alligator who stayed an extra night under a Michigan motel bed, plus the pro-standards guide to documenting the clean — 238 photos across two houses, zero guesswork — the cloth that does the work, beating the turnover clock between an 11 checkout and a 4 check-in, the handsome mall cleaner who landed a coffee deal, the intruder who left toilet-paper roses, the rag rule, hospital bed corners, hard-water spots, baseboards, the guest-ready checklist, and the products we stake our name on. Want a topic, or the whole shelf?",
+      reply("Notes From The Caddy — 20 posts from real jobs and the wildest true stories in cleaning: today's pro-standards guide to the last empty-handed walk after the car is packed, yesterday's products-we-use guide to the mango bottle that does the actual work in our caddy, the bizarre-but-true story of Wally, the alligator who stayed an extra night under a Michigan motel bed, plus the pro-standards guide to documenting the clean — 238 photos across two houses, zero guesswork — the cloth that does the work, beating the turnover clock between an 11 checkout and a 4 check-in, the handsome mall cleaner who landed a coffee deal, the intruder who left toilet-paper roses, the rag rule, hospital bed corners, hard-water spots, baseboards, the guest-ready checklist, and the products we stake our name on. Want a topic, or the whole shelf?",
         [goAction("Open the blog", "blog", true),
          ask("Bizarre but true", "Show bizarre but true posts"), ask("Turnover tips", "Show turnover tips"),
          ask("Pro standards", "Show pro standards"), ask("Products we use", "Show products we use")]);
