@@ -1549,7 +1549,7 @@
       <div class="team-head">
         <p class="kicker">The faces behind the standard</p>
         <h2 class="section-title">Meet The Team</h2>
-        <p class="lede">When you hire Clean City Experts, these are the people standing behind the work — on the schedule, on the job, and on the details. Dante and Ja&rsquo;Kyra &ldquo;Jersey&rdquo; Davis are the core, Christian L Jones is co-owner for field operations, and Christen of Lux Shine Solutions is our referral partner for Volta Stays properties. Andi H and Jay of Highly Rated Cleaners and EventsByMara are long-running partners who trust us with their guests and events.</p>
+        <p class="lede">When you hire Clean City Experts, these are the people standing behind the work — on the schedule, on the job, and on the details. Dante leads operations and Ja&rsquo;Kyra &ldquo;Jersey&rdquo; Davis leads scheduling and support. Christian L Jones, co-owner and field operations lead, helps set the standard on site: quality checks, crew support, equipment and supply readiness, and making sure every property is finished guest ready. Christen of Lux Shine Solutions is our referral partner for Volta Stays properties. Andi H and Jay of Highly Rated Cleaners and EventsByMara are long-running partners who trust us with their guests and events.</p>
       </div>
       <div class="owner-grid team-profile">
       <figure class="owner-photo">
@@ -4196,6 +4196,11 @@
     if(has(t, ["dante", "owner", "founder", "who runs", "boss"])){
       reply("Dante' Boddie — Atlanta born and bred, Director of Operations and founder of Clean City Experts. His line: a clean space is respect, and \"good enough\" doesn't ship. The full story is in Meet The Team.",
         [goAction("Meet Dante' & the team", "team", true), ask("Get a quote", "Get a quote")]);
+      return;
+    }
+    if(has(t, ["christian", "chris jones", "co-owner", "co owner", "field operations"])){
+      reply("Christian L Jones is co-owner of Clean City Experts and our field operations lead. He helps set the standard on site through quality checks, crew support, equipment and supply readiness, and final details, so every property is finished guest ready.",
+        [goAction("Meet Christian & the team", "team", true)]);
       return;
     }
     if(has(t, ["jakyra", "ja'kyra", "jersey"])){
