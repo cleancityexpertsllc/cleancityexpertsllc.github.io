@@ -397,6 +397,14 @@
   .stat .num span{color:var(--cyan)}
   .stat .label{color:var(--on-navy-muted); font-size:15px; margin-top:6px; line-height:1.4}
 
+  .proof-stats{margin-top:0}
+  .proof-stats .stats-in{grid-template-columns:repeat(3,1fr)}
+  .proof-stats .stat:nth-child(4){border-left:none; padding-left:0}
+  .proof-head{padding:44px 0 6px}
+  .proof-head .section-title{color:#fff}
+  .proof-note{color:var(--on-navy-muted); font-size:16px; line-height:1.55; margin:12px 0 0; max-width:720px}
+  @media (max-width:760px){.proof-stats .stats-in{grid-template-columns:repeat(2,1fr)} .proof-stats .stat:nth-child(4){border-left:1px solid rgba(234,247,251,.16); padding-left:18px} .proof-stats .stat:nth-child(odd){border-left:none; padding-left:0}}
+
   /* Services */
   .services-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:20px; margin-top:40px}
   .service{
@@ -1474,7 +1482,7 @@
       <div class="about-copy">
         <p class="kicker">About Clean City Experts</p>
         <h2 class="section-title">Built On The Work, Not The Talk</h2>
-        <p>Clean City Experts LLC was founded by <strong>Dante' Boddie</strong>, our Director of Operations, and built job by job across Atlanta and South Metro Atlanta. We hold an apartment-company contract covering <strong>200+ move-in and turnover cleans</strong>, we've completed <strong>200+ Airbnb turnovers</strong> for hosts who live and die by their reviews, and our crews clean a <strong>medical office, an animal hospital, and apartment amenity spaces</strong> on recurring schedules.</p>
+        <p>Clean City Experts LLC was founded by <strong>Dante' Boddie</strong>, our Director of Operations, and built job by job across Atlanta and South Metro Atlanta. We hold an apartment-company contract covering <strong>200+ move-in and turnover cleans</strong>, we've completed <strong>200+ Airbnb turnovers</strong> for hosts who live and die by their reviews, and our crews have cleaned <strong>4 medical offices, a school, 3 event spaces, a restaurant opening, and multiple post-construction jobs</strong>, alongside apartment amenity spaces on recurring schedules.</p>
         <p>That's the mix that sets our standard. A medical office teaches you disinfection discipline. An Airbnb teaches you that a guest notices everything. An apartment community teaches you volume without excuses. We bring all three to every job — and yes, Squirt, our spray-bottle mascot, holds us to it.</p>
         <ul class="standard-list">
           <li><span class="n">1</span><div><b>Cross-contamination rules</b><span>A rag that touches a toilet never touches anything else. Ever.</span></div></li>
@@ -1535,6 +1543,26 @@
           <a class="btn btn-ghost" href="#contact">Book a cleaning</a>
         </div>
       </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- PROOF STATS -->
+  <section class="stats proof-stats" id="proof" aria-label="Clean City Experts experience">
+    <div class="wrap">
+      <div class="proof-head">
+        <p class="kicker">The record</p>
+        <h2 class="section-title">More Than Turnovers</h2>
+        <p class="proof-note">Medical discipline, event pressure, opening-day detail. Our team experience also includes dialysis centers, cleaned to the standard patients deserve.</p>
+      </div>
+      <div class="stats-in">
+        <div class="stat"><div class="num">4</div><div class="label">Medical offices cleaned: women&rsquo;s health, neurology, gastroenterology &amp; veterinary care</div></div>
+        <div class="stat"><div class="num">100<span>+</span></div><div class="label">Event turnovers &amp; after-event cleans</div></div>
+        <div class="stat"><div class="num">3</div><div class="label">Event spaces kept guest-ready</div></div>
+        <div class="stat"><div class="num">1</div><div class="label">School cleaned top to bottom</div></div>
+        <div class="stat"><div class="num">1</div><div class="label">Restaurant cleaned for opening</div></div>
+        <div class="stat"><div class="num">Multiple</div><div class="label">Post-construction cleans, dust to detail</div></div>
       </div>
     </div>
   </section>
@@ -3888,7 +3916,7 @@
       return;
     }
     if(has(t, ["your rating", "how are you rated", "testimonial", "what do clients say", "reviews say", "proof"])){
-      reply("The record, straight: 5.0 stars on Turno from our host Andi H across 11 properties, 200+ apartment move-in and turnover cleans under contract, and a medical office plus an animal hospital on recurring schedules. No stock testimonials — that's the actual book.",
+      reply("The record, straight: 5.0 stars on Turno from our host Andi H across 11 properties, 200+ apartment move-in and turnover cleans under contract, 4 medical offices, 100+ event turnovers across 3 event spaces, a school, a restaurant opening, and multiple post-construction cleans. No stock testimonials — that's the actual book.",
         [goAction("See Reviews & Proof", "reviews", true), ask("Leave a review", "Leave a review")]);
       return;
     }
@@ -4090,7 +4118,7 @@
       return;
     }
     if(has(t, ["about the company", "about clean city", "how long", "experience", "why choose", "why you", "your standard", "trust the experts"])){
-      reply("Built job by job in Atlanta: 200+ Airbnb turnovers, 200+ apartment move-in and turnover cleans under contract, a medical office and an animal hospital on recurring schedules. The standard is simple — clean it like the next person through the door is inspecting it. Trust The Experts, See The Difference™.",
+      reply("Built job by job in Atlanta: 200+ Airbnb turnovers, 200+ apartment move-in and turnover cleans under contract, 4 medical offices, 100+ event turnovers, a school, a restaurant opening, and multiple post-construction cleans. The standard is simple — clean it like the next person through the door is inspecting it. Trust The Experts, See The Difference™.",
         [goAction("About Clean City Experts", "about", true),
          goAction("See the work", "work"), ask("Get a quote", "Get a quote")]);
       return;
