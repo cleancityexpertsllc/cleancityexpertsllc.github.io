@@ -1243,7 +1243,7 @@
     .reader-nav .btn{flex:1}
   }
 </style>
-</head>
+<style>.cert-badges{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin:22px auto 6px}.cert-badge{display:flex;align-items:center;gap:12px;padding:12px 18px;border:2px solid rgba(45,212,191,.65);border-radius:999px;background:rgba(8,47,73,.55);color:#fff;text-align:left}.cert-badge .shield{font-size:26px;line-height:1}.cert-badge b{display:block;font-size:18px;letter-spacing:.04em;text-transform:uppercase}.cert-badge span{display:block;font-size:13px;opacity:.85}</style></head>
 <body>
 
 <header id="site-header">
@@ -1604,7 +1604,7 @@
       <div class="proof-head">
         <p class="kicker">The record</p>
         <h2 class="section-title">More Than Turnovers</h2>
-        <p class="proof-note">Medical discipline, event pressure, opening-day detail. Our team experience also includes dialysis centers, cleaned to the standard patients deserve.</p>
+        <p class="proof-note">Medical discipline, event pressure, opening-day detail. Our team experience also includes dialysis centers, cleaned to the standard patients deserve.</p><div class="cert-badges" aria-label="Safety credentials"><div class="cert-badge"><div class="shield" aria-hidden="true">🛡️</div><div><b>OSHA Compliant</b><span>Workplace safety standards</span></div></div><div class="cert-badge"><div class="shield" aria-hidden="true">✚</div><div><b>BBP Certified</b><span>Bloodborne Pathogens</span></div></div></div>
       </div>
       <div class="stats-in">
         <div class="stat"><div class="num">4</div><div class="label">Medical offices cleaned: women&rsquo;s health, neurology, gastroenterology &amp; veterinary care</div></div>
@@ -4002,7 +4002,7 @@
       return;
     }
     if(has(t, ["your rating", "how are you rated", "testimonial", "what do clients say", "reviews say", "proof"])){
-      reply("The record, straight: 5.0 stars on Turno from our host Andi H across 25+ properties with Andi H and Jay of Highly Rated Cleaners, 200+ apartment move-in and turnover cleans under contract, 4 medical offices, 100+ event turnovers across 3 event spaces, a school, a restaurant opening, and multiple post-construction cleans. No stock testimonials — that's the actual book.",
+      reply("The record, straight: 5.0 stars on Turno from our host Andi H across 25+ properties with Andi H and Jay of Highly Rated Cleaners, 200+ apartment move-in and turnover cleans under contract, 4 medical offices, 100+ event turnovers across 3 event spaces, a school, a restaurant opening, and multiple post-construction cleans. OSHA compliant and BBP certified for bloodborne pathogens. No stock testimonials — that's the actual book.",
         [goAction("See Reviews & Proof", "reviews", true), ask("Leave a review", "Leave a review")]);
       return;
     }
@@ -4204,7 +4204,7 @@
       return;
     }
     if(has(t, ["about the company", "about clean city", "how long", "experience", "why choose", "why you", "your standard", "trust the experts"])){
-      reply("Built job by job in Atlanta: 200+ Airbnb turnovers, 200+ apartment move-in and turnover cleans under contract, 4 medical offices, 100+ event turnovers, a school, a restaurant opening, and multiple post-construction cleans. The standard is simple — clean it like the next person through the door is inspecting it. Trust The Experts, See The Difference™.",
+      reply("Built job by job in Atlanta: 200+ Airbnb turnovers, 200+ apartment move-in and turnover cleans under contract, 4 medical offices, 100+ event turnovers, a school, a restaurant opening, and multiple post-construction cleans. OSHA compliant and BBP certified for bloodborne pathogens. The standard is simple — clean it like the next person through the door is inspecting it. Trust The Experts, See The Difference™.",
         [goAction("About Clean City Experts", "about", true),
          goAction("See the work", "work"), ask("Get a quote", "Get a quote")]);
       return;
