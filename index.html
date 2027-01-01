@@ -1934,10 +1934,10 @@
     <div class="wrap">
       <p class="kicker">The Clean City blog</p>
       <h2 class="section-title">Notes From The Caddy</h2>
-      <p class="lede">Twenty posts from real jobs and the wildest true stories in cleaning — the rules, products, and details behind our standard. Pick a post to read it right here.</p>
+      <p class="lede">Twenty-one posts from real jobs and the wildest true stories in cleaning — the rules, products, and details behind our standard. Pick a post to read it right here.</p>
 
       <div class="blog-filters" role="group" aria-label="Filter posts">
-        <button class="chip" type="button" data-filter="all" aria-pressed="true">All 20 posts</button>
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">All 21 posts</button>
         <button class="chip" type="button" data-filter="standards" aria-pressed="false">Pro standards</button>
         <button class="chip" type="button" data-filter="products" aria-pressed="false">Products we use</button>
         <button class="chip" type="button" data-filter="turnover" aria-pressed="false">Turnover tips</button>
@@ -1947,6 +1947,12 @@
       <article class="reader" id="reader" aria-live="polite"></article>
 
       <div class="post-grid" id="post-grid">
+        <article class="post-card" data-cat="bizarre" data-post="robot-cleaners">
+          <div class="meta">Bizarre but true · Jan 1, 2027</div>
+          <h3>She Hired Cleaners. Robots Showed Up At The Door.</h3>
+          <p>A California homeowner booked a cleaning and humanoid robots walked up her path — 8.3 million views later, the plot twist is a human was still driving. The pro lesson for the new year: judgment doesn't come in a robot suit. Yet.</p>
+          <button class="read" type="button" data-read="robot-cleaners">Read the post →</button>
+        </article>
         <article class="post-card" data-cat="standards" data-post="last-walk">
           <div class="meta">Pro standards · Dec 31, 2026</div>
           <h3>The Last Walk Is The Real Clean: Why Pros Check After The Car Is Packed</h3>
@@ -2072,6 +2078,27 @@
   </section>
 
   <!-- POST TEMPLATES -->
+  <template id="tpl-robot-cleaners">
+    <div class="meta"><span class="cat">Bizarre but true</span><span>January 1, 2027</span><span>By Clean City Experts</span><span>3 min read</span></div>
+    <h3>She Hired Cleaners. Robots Showed Up At The Door.</h3>
+    <div class="body">
+      <p>Happy New Year, Atlanta. If your resolution was “finally hire somebody to clean,” take heart: at least when you book us, a person shows up. In California last month, a homeowner booked a cleaning, looked out the front window — and watched a robot walk up her path wearing shoe covers.</p>
+      <p>That is exactly what happened to California homeowner Cambree Bernkopf. Her TikTok, captioned “POV you hired robots to clean your house” and “Craziest two hours of my life,” had passed 8.3 million views by Dec. 20.</p>
+      <p>The robots — from San Francisco startup Tau Robotics — wore gray sweatpants, black long-sleeve shirts, protective shoe covers, and a badge that said it all: “HUMAN + AI OPERATED.” A human staff member came along carrying the spray bottles, scrubbers, and cloths. Even the future travels with a caddy.</p>
+      <p>And to be fair, the robots worked. One crouched in front of the open oven and scrubbed the racks and glass door. In the bathroom, it sprayed disinfectant on the toilet and wiped the rim with a pink cloth. It vacuumed, mopped, and finished by folding fleece blankets across the sofa.</p>
+      <p>It also fumbled tearing off a sheet of paper towel and struggled to pick up the roll. When a viewer asked how it avoids spreading germs after cleaning a toilet, Bernkopf posted a follow-up showing the robot rinsing its hands — three times during the cleaning, she said. Respect. The rag rule survives the robot age.</p>
+      <h4>The plot twist</h4>
+      <p>Here is the part the viral clip does not shout: those robots were not thinking for themselves. Tau operates them remotely — off-site operators in VR headsets, watching through cameras on the robots' heads and wrists, controlling their hands and arms in real time. The AI helps with balance and coordination. The human does the cleaning decisions.</p>
+      <p>Bookings are invite-only in the San Francisco Bay Area, Los Angeles, and New York while the company collects real-world data to make the robots more autonomous someday. Someday is doing a lot of work in that sentence.</p>
+      <p>House cleaners in the comments were not worried. One wrote that she was glad to see her job secure for at least a few more years.</p>
+      <h4>The Clean City lesson</h4>
+      <p>A robot can hold a spray bottle. What it cannot do — not yet — is walk into a turnover and read the room: the shower floor that needs a Magic Eraser, the stained linen that needs bagging and labeling, the baseboards that tell you whether the last crew cared, the guest-ready standard that lives in a checklist and a pair of trained eyes.</p>
+      <p>Cleaning looks like scrubbing from the outside. From the inside, it is judgment — what to hit first, what is damage versus dirt, what “done” actually means before the next guest walks in. That is why even the robot company sends a human.</p>
+      <p>So here is our New Year's promise, Atlanta: when you call Clean City Experts in 2027, no robot shows up. People do — uniform on, caddy stocked, checklist in hand, photos to prove it. The future can wait its turn. Your next guest cannot.</p>
+      <p>Trust The Experts, See The Difference™ — Atlanta and South Metro Atlanta, call or text (470) 694-8917.</p>
+      <p class="source">Source: <a href="https://www.newscubby.com/briefings/humanoid-robots-clean-california-home-viral-video-december-2026" target="_blank" rel="noopener">NewsCubby, “Humanoid Robots Show Up to Clean a California Home,” Dec. 22, 2026</a>.</p>
+    </div>
+  </template>
   <template id="tpl-last-walk">
     <div class="meta"><span class="cat">Pro standards</span><span>December 31, 2026</span><span>By Clean City Experts</span><span>3 min read</span></div>
     <h3>The Last Walk Is The Real Clean: Why Pros Check After The Car Is Packed</h3>
@@ -2870,8 +2897,9 @@
 </script>
 <script>
 (function(){
-  var order = ["last-walk","lysol-mango","first-sixty-seconds","alligator-extra-night","photo-proof","microfiber-cloths","turnover-clock","handsome-cleaner-coffee-deal","toilet-paper-roses","orange-glo","rag-rule","bed-corners","comet","floor-cleaner","vacuum","hard-water","checklist","baseboards","medical","trash-can"];
+  var order = ["robot-cleaners","last-walk","lysol-mango","first-sixty-seconds","alligator-extra-night","photo-proof","microfiber-cloths","turnover-clock","handsome-cleaner-coffee-deal","toilet-paper-roses","orange-glo","rag-rule","bed-corners","comet","floor-cleaner","vacuum","hard-water","checklist","baseboards","medical","trash-can"];
   var titles = {
+    "robot-cleaners":"She Hired Cleaners. Robots Showed Up At The Door.",
     "last-walk":"The Last Walk Is The Real Clean: Why Pros Check After The Car Is Packed",
     "lysol-mango":"Mango In The Caddy: Why Our All-Purpose Spray Earns Its Spot",
     "first-sixty-seconds":"The First 60 Seconds: Turnover Details Guests Judge Before They Unpack",
@@ -3573,6 +3601,7 @@
   }
 
   var POSTS = [
+    {slug:"robot-cleaners", title:"She Hired Cleaners. Robots Showed Up At The Door.", keys:["robot","robots","robot cleaners","humanoid","tau robotics","bizarre post","new year post"]},
     {slug:"last-walk", title:"The Last Walk Is The Real Clean: Why Pros Check After The Car Is Packed", keys:["last walk","final walkthrough","empty-handed walk","car is packed","pro standards post","finishing standard"]},
     {slug:"lysol-mango", title:"Mango In The Caddy: Why Our All-Purpose Spray Earns Its Spot", keys:["lysol mango","mango in the caddy","lysol post","all-purpose spray post","all purpose spray post","mango bottle"]},
     {slug:"first-sixty-seconds", title:"The First 60 Seconds: Turnover Details Guests Judge Before They Unpack", keys:["first 60 seconds","first sixty seconds","sixty seconds","60-second standard","guests judge","smell test","first impression post","before they unpack"]},
@@ -3956,7 +3985,7 @@
           if(window.innerWidth <= 860) setTimeout(function(){ closePanel(false); }, 450);
         });
       } else {
-        reply("That's the end of the shelf in that direction. The blog has 20 posts — want the list?",
+        reply("That's the end of the shelf in that direction. The blog has 21 posts — want the list?",
           [goAction("Open the blog", "blog", true)]);
       }
       return;
@@ -3968,7 +3997,7 @@
     else if(has(t, ["bizarre but true", "bizarre posts"])) filter = "bizarre";
     else if(has(t, ["all posts", "every post"])) filter = "all";
     if(filter && has(t, ["show", "filter", "only", "see", "open", "posts", "tips", "standards", "products", "bizarre"])){
-      var names = {all:"all 20 posts", standards:"the pro-standards posts",
+      var names = {all:"all 21 posts", standards:"the pro-standards posts",
                    products:"the products-we-use posts", turnover:"the turnover-tips posts",
                    bizarre:"the bizarre-but-true posts"};
       reply("Filtered the blog to " + names[filter] + " and took you there.", null, function(){
@@ -4157,7 +4186,7 @@
 
     /* blog list */
     if(has(t, ["blog", "articles", "posts", "cleaning tips", "tips"])){
-      reply("Notes From The Caddy — 20 posts from real jobs and the wildest true stories in cleaning: today's pro-standards guide to the last empty-handed walk after the car is packed, yesterday's products-we-use guide to the mango bottle that does the actual work in our caddy, the bizarre-but-true story of Wally, the alligator who stayed an extra night under a Michigan motel bed, plus the pro-standards guide to documenting the clean — 238 photos across two houses, zero guesswork — the cloth that does the work, beating the turnover clock between an 11 checkout and a 4 check-in, the handsome mall cleaner who landed a coffee deal, the intruder who left toilet-paper roses, the rag rule, hospital bed corners, hard-water spots, baseboards, the guest-ready checklist, and the products we stake our name on. Want a topic, or the whole shelf?",
+      reply("Notes From The Caddy — 21 posts from real jobs and the wildest true stories in cleaning: today's bizarre-but-true story of the homeowner who hired cleaners and got robots at the door, yesterday's pro-standards guide to the last empty-handed walk after the car is packed, the products-we-use guide to the mango bottle that does the actual work in our caddy, the bizarre-but-true story of Wally, the alligator who stayed an extra night under a Michigan motel bed, plus the pro-standards guide to documenting the clean — 238 photos across two houses, zero guesswork — the cloth that does the work, beating the turnover clock between an 11 checkout and a 4 check-in, the handsome mall cleaner who landed a coffee deal, the intruder who left toilet-paper roses, the rag rule, hospital bed corners, hard-water spots, baseboards, the guest-ready checklist, and the products we stake our name on. Want a topic, or the whole shelf?",
         [goAction("Open the blog", "blog", true),
          ask("Bizarre but true", "Show bizarre but true posts"), ask("Turnover tips", "Show turnover tips"),
          ask("Pro standards", "Show pro standards"), ask("Products we use", "Show products we use")]);
