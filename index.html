@@ -1568,8 +1568,6 @@
         <div class="stat"><div class="num">1 + 1</div><div class="label">School cleaned top to bottom · restaurant cleaned for opening</div></div>
         <div class="stat"><div class="num">Multiple</div><div class="label">Post-construction cleans, dust to detail · plus consulting office, parking deck, church &amp; amenities experience</div></div>
         <div class="stat"><div class="num">Weekly</div><div class="label">Recurring medical office since May 2026 · recurring animal hospital since October 2026</div></div>
-        <div class="stat"><div class="num">5.0</div><div class="label">Turno rating with Andi H &amp; Jay of Highly Rated Cleaners, client since May 2026, 25+ properties</div></div>
-        <div class="stat"><div class="num">10/10</div><div class="label">Monthly inspection score on our recurring animal-hospital account, December 2026</div></div>
       </div>
       <p class="proof-note">Atlanta is home turf, born and bred — Dante played baseball for Grant Park and went to Camp Best Friends there as a teenager.</p>
     </div>
@@ -1709,19 +1707,29 @@
     <div class="wrap">
       <p class="kicker">Rated by the people who rebook us</p>
       <h2 class="section-title">Reviews</h2>
-      <p class="lede">No stock testimonials — a five-star host rating and a perfect monthly inspection, earned on the schedule.</p>
+      <p class="lede">Real reviews, added as they come in. No stock testimonials, no made up names.</p>
       <div class="reviews-grid">
         <article class="review-card">
           <div class="stars" role="img" aria-label="Rated 5 out of 5 stars">★★★★★</div>
           <div class="score">5.0</div>
-          <h3>Five stars on Turno</h3>
-          <p>Our host rating on Turno, the platform Airbnb hosts use to book turnover cleaners — earned flip after flip, guest after guest.</p>
-          <p class="who">Andi H<span>Andi H &amp; Jay, Highly Rated Cleaners · 25+ properties · client since May 2026</span></p>
+          <h3>Turno host rating</h3>
+          <p>Two 5 star reviews. Detail oriented · Professional · Responsive · On time · Thorough · Careful · Polite.</p>
+          <p class="who">Turno<span>Platform Airbnb hosts use to book turnover cleaners</span></p>
+        </article>
+        <article class="review-card">
+          <div class="stars" role="img" aria-label="Rated 5 out of 5 stars">★★★★★</div>
+          <p>&ldquo;Very professional always on time and gets the job done. Definitely one of my top cleaners.&rdquo;</p>
+          <p class="who">Host in Stone Mountain, GA<span>Turno · January 2027</span></p>
+        </article>
+        <article class="review-card">
+          <div class="stars" role="img" aria-label="Rated 5 out of 5 stars">★★★★★</div>
+          <p>&ldquo;I recently hired Dante for a deep clean of my property, and I couldn&rsquo;t be more impressed! From start to finish, the team demonstrated exceptional professionalism, attention to detail, and a genuine commitment to delivering outstanding service. They were incredibly responsive and accommodating when scheduling the appointment. On the day of the service, the team arrived promptly and fully equipped. They were friendly, courteous, and respectful of my home. The quality of the cleaning was phenomenal. Every nook and cranny was meticulously cleaned, and my home has never looked or felt this pristine. They went above and beyond, tackling areas that other cleaning services often overlook. It&rsquo;s clear that Clean City Experts take immense pride in their work and strive for perfection.&rdquo;</p>
+          <p class="who">Host in Covington, Georgia<span>Turno · July 2024</span></p>
         </article>
         <article class="review-card">
           <div class="score">10/10</div>
           <h3>Monthly inspection, perfect score</h3>
-          <p>Our recurring animal-hospital account scored 10 out of 10 on its December 2026 monthly inspection.</p>
+          <p>Our recurring animal hospital account scored 10 out of 10 on its December 2026 monthly inspection.</p>
           <p class="who">Animal hospital account<span>Recurring since October 2026</span></p>
         </article>
       </div>
@@ -3946,7 +3954,7 @@
       return;
     }
     if(has(t, ["your rating", "how are you rated", "testimonial", "what do clients say", "reviews say", "proof"])){
-      reply("The record, straight: 5.0 stars on Turno from our host Andi H across 25+ properties with Andi H and Jay of Highly Rated Cleaners, 200+ apartment move-in and turnover cleans under contract, 4 medical offices, 100+ event turnovers across 3 event spaces, a school, a restaurant opening, and multiple post-construction cleans. OSHA compliant and BBP certified for bloodborne pathogens. No stock testimonials — that's the actual book.",
+      reply("The record, straight: 5.0 stars on Turno across two 5 star host reviews, 200+ apartment move-in and turnover cleans under contract, 4 medical offices, 100+ event turnovers across 3 event spaces, a school, a restaurant opening, and multiple post-construction cleans. OSHA compliant and BBP certified for bloodborne pathogens. No stock testimonials — that's the actual book.",
         [goAction("See Reviews & Proof", "reviews", true), ask("Leave a review", "Leave a review")]);
       return;
     }
