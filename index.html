@@ -1942,10 +1942,10 @@
     <div class="wrap">
       <p class="kicker">The Clean City blog</p>
       <h2 class="section-title">Notes From The Caddy</h2>
-      <p class="lede">Twenty-one posts from real jobs and the wildest true stories in cleaning — the rules, products, and details behind our standard. Pick a post to read it right here.</p>
+      <p class="lede">Twenty-two posts from real jobs and the wildest true stories in cleaning — the rules, products, and details behind our standard. Pick a post to read it right here.</p>
 
       <div class="blog-filters" role="group" aria-label="Filter posts">
-        <button class="chip" type="button" data-filter="all" aria-pressed="true">All 21 posts</button>
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">All 22 posts</button>
         <button class="chip" type="button" data-filter="standards" aria-pressed="false">Pro standards</button>
         <button class="chip" type="button" data-filter="products" aria-pressed="false">Products we use</button>
         <button class="chip" type="button" data-filter="turnover" aria-pressed="false">Turnover tips</button>
@@ -1955,6 +1955,12 @@
       <article class="reader" id="reader" aria-live="polite"></article>
 
       <div class="post-grid" id="post-grid">
+        <article class="post-card" data-cat="turnover" data-post="dont-make-the-bed-first">
+          <div class="meta">Turnover tips · Jan 2, 2027</div>
+          <h3>Don't Make The Bed First: The Turnover Order That Saves The Flip</h3>
+          <p>A made bed looks like progress. On a turnover, it can be a trap. The order pros actually run — laundry, trash, dwell time, then the pretty stuff — so the flip finishes once, not twice.</p>
+          <button class="read" type="button" data-read="dont-make-the-bed-first">Read the post →</button>
+        </article>
         <article class="post-card" data-cat="bizarre" data-post="robot-cleaners">
           <div class="meta">Bizarre but true · Jan 1, 2027</div>
           <h3>She Hired Cleaners. Robots Showed Up At The Door.</h3>
@@ -2086,6 +2092,27 @@
   </section>
 
   <!-- POST TEMPLATES -->
+  <template id="tpl-dont-make-the-bed-first">
+    <div class="meta"><span class="cat">Turnover tips</span><span>January 2, 2027</span><span>By Clean City Experts</span><span>3 min read</span></div>
+    <h3>Don't Make The Bed First: The Turnover Order That Saves The Flip</h3>
+    <div class="body">
+      <p>Every new cleaner wants to make the bed first. We understand. A tight bed with hospital corners photographs like victory, and victory feels good at 11:05 a.m. with a 4 p.m. check-in staring at you.</p>
+      <p>Here is the professional secret: on a turnover, the bed is nearly the last thing we finish. Not because beds do not matter — guests judge them hard — but because order is what saves the flip. Clean in the wrong sequence and you will clean the same room twice, once for real and once to fix what your own work tracked back in.</p>
+      <p>After 200+ Airbnb and short-term rental turnovers across Atlanta and South Metro Atlanta, this is the order that holds up.</p>
+      <h4>1. Start the clocks that run without you</h4>
+      <p>Laundry first. Strip the beds and towels, check every piece for stains before it goes in the wash, and get that machine running in the first minutes — it is the only crew member who works for free while you do everything else. Same logic for anything that needs to soak or dwell: spray the shower, the toilet, the stovetop, and the counters, then walk away and let the product earn its keep. Dwell time is not waiting time. It is working time you do not have to stand over.</p>
+      <h4>2. Trash out, all the way out</h4>
+      <p>Next, every trash can in the unit gets pulled, tied, and taken out — not staged by the front door like it is waiting for a ride. Trash left inside keeps perfuming the unit while you clean around it, and a bag by the door is exactly what a tired cleaner forgets at the end. Out means out. The unit starts smelling like nothing, which, as we keep saying, is what clean actually smells like.</p>
+      <h4>3. Dirty rooms before pretty rooms</h4>
+      <p>Bathrooms and kitchen get detailed while the laundry runs and the sprays dwell — chrome, mirrors, counters, appliances, the high-touch handles guests put hands on first. Living spaces and bedrooms get reset after, because dust and hair travel. Make the bed before you wipe the bathroom and shake out the towels, and you have just seasoned those fresh sheets with everything you were trying to remove.</p>
+      <h4>4. Beds near the end, floors dead last</h4>
+      <p>Now the bed gets its moment: fresh linens, tight corners, pillows fluffed, throw folded like it means it — onto a room that is already clean, so it stays that way. Floors go last for the same reason. Vacuum and mop after every other job, and nobody — including us — walks the day's work back across them. Then the empty-handed last walk, which regular readers know is where the real clean gets proven.</p>
+      <h4>The home version</h4>
+      <p>Steal the order this weekend. Laundry in first, trash all the way out, spray the bathroom and kitchen and let them sit while you reset the living room, beds after, floors last. You will finish faster, and — this is the part that surprises people — the house will stay clean longer, because you stopped re-dirtying finished rooms on your way to unfinished ones.</p>
+      <p>A made bed is the finish line photo. Professionals just know better than to pose at the finish line before the race is run.</p>
+      <p>Trust The Experts, See The Difference™ — Atlanta and South Metro Atlanta, call or text (470) 694-8917.</p>
+    </div>
+  </template>
   <template id="tpl-robot-cleaners">
     <div class="meta"><span class="cat">Bizarre but true</span><span>January 1, 2027</span><span>By Clean City Experts</span><span>3 min read</span></div>
     <h3>She Hired Cleaners. Robots Showed Up At The Door.</h3>
@@ -2905,8 +2932,9 @@
 </script>
 <script>
 (function(){
-  var order = ["robot-cleaners","last-walk","lysol-mango","first-sixty-seconds","alligator-extra-night","photo-proof","microfiber-cloths","turnover-clock","handsome-cleaner-coffee-deal","toilet-paper-roses","orange-glo","rag-rule","bed-corners","comet","floor-cleaner","vacuum","hard-water","checklist","baseboards","medical","trash-can"];
+  var order = ["dont-make-the-bed-first","robot-cleaners","last-walk","lysol-mango","first-sixty-seconds","alligator-extra-night","photo-proof","microfiber-cloths","turnover-clock","handsome-cleaner-coffee-deal","toilet-paper-roses","orange-glo","rag-rule","bed-corners","comet","floor-cleaner","vacuum","hard-water","checklist","baseboards","medical","trash-can"];
   var titles = {
+    "dont-make-the-bed-first":"Don't Make The Bed First: The Turnover Order That Saves The Flip",
     "robot-cleaners":"She Hired Cleaners. Robots Showed Up At The Door.",
     "last-walk":"The Last Walk Is The Real Clean: Why Pros Check After The Car Is Packed",
     "lysol-mango":"Mango In The Caddy: Why Our All-Purpose Spray Earns Its Spot",
@@ -3609,6 +3637,7 @@
   }
 
   var POSTS = [
+    {slug:"dont-make-the-bed-first", title:"Don't Make The Bed First: The Turnover Order That Saves The Flip", keys:["dont make the bed first","don't make the bed first","make the bed first","turnover order","order that saves the flip","laundry first","cleaning order","sequence post"]},
     {slug:"robot-cleaners", title:"She Hired Cleaners. Robots Showed Up At The Door.", keys:["robot","robots","robot cleaners","humanoid","tau robotics","bizarre post","new year post"]},
     {slug:"last-walk", title:"The Last Walk Is The Real Clean: Why Pros Check After The Car Is Packed", keys:["last walk","final walkthrough","empty-handed walk","car is packed","pro standards post","finishing standard"]},
     {slug:"lysol-mango", title:"Mango In The Caddy: Why Our All-Purpose Spray Earns Its Spot", keys:["lysol mango","mango in the caddy","lysol post","all-purpose spray post","all purpose spray post","mango bottle"]},
@@ -3993,7 +4022,7 @@
           if(window.innerWidth <= 860) setTimeout(function(){ closePanel(false); }, 450);
         });
       } else {
-        reply("That's the end of the shelf in that direction. The blog has 21 posts — want the list?",
+        reply("That's the end of the shelf in that direction. The blog has 22 posts — want the list?",
           [goAction("Open the blog", "blog", true)]);
       }
       return;
@@ -4005,7 +4034,7 @@
     else if(has(t, ["bizarre but true", "bizarre posts"])) filter = "bizarre";
     else if(has(t, ["all posts", "every post"])) filter = "all";
     if(filter && has(t, ["show", "filter", "only", "see", "open", "posts", "tips", "standards", "products", "bizarre"])){
-      var names = {all:"all 21 posts", standards:"the pro-standards posts",
+      var names = {all:"all 22 posts", standards:"the pro-standards posts",
                    products:"the products-we-use posts", turnover:"the turnover-tips posts",
                    bizarre:"the bizarre-but-true posts"};
       reply("Filtered the blog to " + names[filter] + " and took you there.", null, function(){
@@ -4194,7 +4223,7 @@
 
     /* blog list */
     if(has(t, ["blog", "articles", "posts", "cleaning tips", "tips"])){
-      reply("Notes From The Caddy — 21 posts from real jobs and the wildest true stories in cleaning: today's bizarre-but-true story of the homeowner who hired cleaners and got robots at the door, yesterday's pro-standards guide to the last empty-handed walk after the car is packed, the products-we-use guide to the mango bottle that does the actual work in our caddy, the bizarre-but-true story of Wally, the alligator who stayed an extra night under a Michigan motel bed, plus the pro-standards guide to documenting the clean — 238 photos across two houses, zero guesswork — the cloth that does the work, beating the turnover clock between an 11 checkout and a 4 check-in, the handsome mall cleaner who landed a coffee deal, the intruder who left toilet-paper roses, the rag rule, hospital bed corners, hard-water spots, baseboards, the guest-ready checklist, and the products we stake our name on. Want a topic, or the whole shelf?",
+      reply("Notes From The Caddy — 22 posts from real jobs and the wildest true stories in cleaning: today's turnover-tips guide to why pros don't make the bed first — laundry, trash, dwell time, then the pretty stuff — yesterday's bizarre-but-true story of the homeowner who hired cleaners and got robots at the door, the pro-standards guide to the last empty-handed walk after the car is packed, the products-we-use guide to the mango bottle that does the actual work in our caddy, the bizarre-but-true story of Wally, the alligator who stayed an extra night under a Michigan motel bed, plus the pro-standards guide to documenting the clean — 238 photos across two houses, zero guesswork — the cloth that does the work, beating the turnover clock between an 11 checkout and a 4 check-in, the handsome mall cleaner who landed a coffee deal, the intruder who left toilet-paper roses, the rag rule, hospital bed corners, hard-water spots, baseboards, the guest-ready checklist, and the products we stake our name on. Want a topic, or the whole shelf?",
         [goAction("Open the blog", "blog", true),
          ask("Bizarre but true", "Show bizarre but true posts"), ask("Turnover tips", "Show turnover tips"),
          ask("Pro standards", "Show pro standards"), ask("Products we use", "Show products we use")]);
